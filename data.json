@@ -718713,9 +718713,29 @@
   },
   {
     "date": "2026-12-04",
-    "market_breadth": 0.0,
+    "market_breadth": 0.29,
     "strategies": {
-      "momentum": [],
+      "momentum": [
+        {
+          "code": "6150.TWO",
+          "name": "撼訊",
+          "region": "TW",
+          "price": 86.1,
+          "date": "2026-12-04",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": []
+          },
+          "score": 3,
+          "reasons": [
+            "(基礎) 創季新高 +3分",
+            "(基礎) 量增1.2倍"
+          ]
+        }
+      ],
       "day_trading": [],
       "doji_rise": [
         {
@@ -718754,7 +718774,7 @@
           },
           "score": 65,
           "pattern": "標準十字星",
-          "vol_ratio": 75.4,
+          "vol_ratio": 75.5,
           "vol_avg_val": 1.4,
           "trend": "多頭整理",
           "reasons": [
@@ -718981,7 +719001,7 @@
           "price": 22.45,
           "date": "2026-12-04",
           "fundamentals": {
-            "pe": 12.135136,
+            "pe": 12.005348,
             "growth": 12.0,
             "rev_yoy": 0.23,
             "rev_qoq": null,
@@ -719051,7 +719071,7 @@
           "price": 40.4,
           "date": "2026-12-04",
           "fundamentals": {
-            "pe": 12.625,
+            "pe": 12.50774,
             "growth": 1.127,
             "rev_yoy": 0.315,
             "rev_qoq": null,
@@ -719631,7 +719651,7 @@
         "title": "Druckenmiller 風格雷達",
         "subtitle": "先看大盤與產業，再找高信念、可快速驗證 thesis 的股票。",
         "disclaimer": "本工具僅把公開投資哲學轉成量化篩選，僅供研究與教育用途，不構成投資建議。",
-        "generatedAt": "2026-12-04 15:34:44",
+        "generatedAt": "2026-12-04 22:56:30",
         "targetDate": "2026-12-04",
         "status": "ok",
         "market": {
@@ -719640,7 +719660,7 @@
           "suggested_exposure": "0%～20%",
           "score": 0,
           "description": "市場廣度偏弱，保留現金比追高更重要。",
-          "breadth": 0.0
+          "breadth": 0.29
         },
         "industries": [
           {
@@ -719659,15 +719679,6 @@
             "signals": 2,
             "sources": [
               "主動 ETF"
-            ]
-          },
-          {
-            "name": "生技醫療-製藥",
-            "score": -12.0,
-            "netAmount": 0.0,
-            "signals": 1,
-            "sources": [
-              "聖杯出場警示"
             ]
           },
           {
@@ -719974,7 +719985,7 @@
         "title": "台股聖杯雷達",
         "subtitle": "大盤決定倉位，產業決定方向，個股決定進場，風控決定能不能活下來。",
         "disclaimer": "本工具僅供研究與教育用途，不構成投資建議。",
-        "generatedAt": "2026-12-04 15:34:43",
+        "generatedAt": "2026-12-04 22:56:30",
         "targetDate": "2026-12-04",
         "dataSource": "twstock universe + yfinance history",
         "market": {
@@ -719991,63 +720002,14 @@
           "maxIndustryExposure": 0.4,
           "stopMode": "MA20"
         },
-        "industries": [
-          {
-            "industry": "生技醫療-製藥",
-            "baseIndustries": [
-              "生技醫療業"
-            ],
-            "return5": 0.13145545749773402,
-            "return20": -0.12043793003664129,
-            "return60": -0.3922334095502254,
-            "volumeRatio": 1.4516832196467369,
-            "relativeStrength20": -0.12043793003664129,
-            "stockCount": 1,
-            "industryScore": 100.0,
-            "status": "主流強勢",
-            "rank": 1
-          }
-        ],
+        "industries": [],
         "usIndustries": [],
         "usTaiwanMatches": [],
         "candidates": {
           "breakout": [],
           "pullback": [],
           "overheated": [],
-          "exit": [
-            {
-              "code": "6550.TW",
-              "name": "北極星藥業-KY",
-              "industry": "生技醫療-製藥",
-              "baseIndustry": "生技醫療業",
-              "close": 12.05,
-              "price": 12.05,
-              "date": "2026-12-04",
-              "return5": 13.15,
-              "return20": -12.04,
-              "return60": -39.22,
-              "relativeStrength20": -12.04,
-              "volumeRatio": 1.45,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 41.0,
-              "action": "出場",
-              "ma5": 12.31,
-              "ma10": 11.58,
-              "ma20": 12.33,
-              "ma60": 15.37,
-              "ma120": 19.2,
-              "stopPrices": {
-                "MA20": 12.33,
-                "最近回檔低點": 10.35,
-                "固定 7%": 11.21
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            }
-          ]
+          "exit": []
         },
         "rerun": {
           "githubActions": "Actions > Daily Stock Scan > Run workflow，可選只重跑台股聖杯與美股產業資料。",
@@ -720071,34 +720033,14 @@
         "status": "needs_sponsor",
         "source": "FinMind TaiwanStockTradingDailyReport",
         "sourceNote": "目前的 FINMIND_TOKEN 可登入，但 TaiwanStockTradingDailyReport 需要 FinMind Sponsor 權限。",
-        "generatedAt": "2026-12-04 15:34:45",
+        "generatedAt": "2026-12-04 22:56:32",
         "date": "2026-12-04",
-        "targets": 20,
+        "targets": 21,
         "items": [],
         "errors": [
           {
-            "code": "3711",
-            "name": "日月光投控",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "5201",
-            "name": "凱衛",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
             "code": "5212",
             "name": "凌網",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "3443",
-            "name": "創意",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "2360",
-            "name": "致茂",
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
@@ -720107,8 +720049,23 @@
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
+            "code": "2360",
+            "name": "致茂",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
             "code": "2449",
             "name": "京元電子",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "8050",
+            "name": "廣積",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "3443",
+            "name": "創意",
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
@@ -720117,13 +720074,18 @@
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
-            "code": "3665",
-            "name": "貿聯-KY",
+            "code": "3711",
+            "name": "日月光投控",
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
-            "code": "1229",
-            "name": "聯華",
+            "code": "6150",
+            "name": "撼訊",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "1323",
+            "name": "永裕",
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           }
         ]
@@ -720149,6 +720111,27 @@
           "put_option_price": 101.5075,
           "guaranteed": false,
           "desc": "CB:凌網一 | 雙低:124.34"
+        },
+        {
+          "code": "8050.TWO",
+          "name": "廣積",
+          "price": 54.0,
+          "pct_change": 3.05,
+          "cb_code": "80506",
+          "cb_name": "廣積六",
+          "cb_price": 102.6,
+          "conversion_price": 75.0,
+          "conversion_value": 72.0,
+          "premium_pct": 42.5,
+          "double_low": 145.1,
+          "cb_trade_date": "2026-12-04",
+          "cb_units": 2.0,
+          "cb_trade_value": 205200.0,
+          "maturity_date": "2027-11-22",
+          "put_option_date": "2025-11-22",
+          "put_option_price": 100.75,
+          "guaranteed": false,
+          "desc": "CB:廣積六 | 雙低:145.1"
         },
         {
           "code": "5201.TWO",
