@@ -743931,9 +743931,137 @@
   },
   {
     "date": "2026-12-16",
-    "market_breadth": 0.32,
+    "market_breadth": 1.0,
     "strategies": {
       "momentum": [
+        {
+          "code": "2412.TW",
+          "name": "中華電",
+          "region": "TW",
+          "price": 173.5,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 31.893381,
+            "growth": 0.294,
+            "rev_yoy": 0.167,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 66943910000.0,
+                "qoq": 0.1029858029270947
+              },
+              {
+                "date": "2026-06",
+                "revenue": 60693356000.0,
+                "qoq": 0.022106852777615035
+              },
+              {
+                "date": "2026-03",
+                "revenue": 59380637000.0,
+                "qoq": -0.08694953357583292
+              },
+              {
+                "date": "2025-12",
+                "revenue": 65035438000.0,
+                "qoq": 0.13457065220529585
+              }
+            ]
+          },
+          "score": 9,
+          "reasons": [
+            "(基礎) 創季新高 +3分",
+            "(加分) 兩年新高 +2分",
+            "★營收年增>15% (+3分)",
+            "(加分) EPS高成長 (+1分)"
+          ]
+        },
+        {
+          "code": "2471.TW",
+          "name": "資通",
+          "region": "TW",
+          "price": 101.0,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 20.486816,
+            "growth": 0.123,
+            "rev_yoy": 0.048,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 257838000.0,
+                "qoq": 0.06282873584065689
+              },
+              {
+                "date": "2026-06",
+                "revenue": 242596000.0,
+                "qoq": 0.044488360177901774
+              },
+              {
+                "date": "2026-03",
+                "revenue": 232263000.0,
+                "qoq": -0.05554584158456102
+              },
+              {
+                "date": "2025-09",
+                "revenue": 245923000.0,
+                "qoq": 0.04634282286166506
+              }
+            ]
+          },
+          "score": 7,
+          "reasons": [
+            "(基礎) 創季新高 +3分",
+            "(基礎) 量增1.2倍",
+            "(加分) 兩年新高 +2分",
+            "(加分) 營收正成長 (+1分)",
+            "(加分) 本益比合理 (+1分)"
+          ]
+        },
+        {
+          "code": "2849.TW",
+          "name": "安泰銀",
+          "region": "TW",
+          "price": 17.3,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 20.116278,
+            "growth": 0.0,
+            "rev_yoy": 0.108,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-03",
+                "revenue": 1593172000.0,
+                "qoq": 0.031183960056776955
+              },
+              {
+                "date": "2025-12",
+                "revenue": 1544993000.0,
+                "qoq": 0.05373672422118614
+              },
+              {
+                "date": "2025-09",
+                "revenue": 1466204000.0,
+                "qoq": 0.05679596080452355
+              },
+              {
+                "date": "2025-06",
+                "revenue": 1387405000.0,
+                "qoq": 0.01571222225231946
+              }
+            ]
+          },
+          "score": 7,
+          "reasons": [
+            "(基礎) 創季新高 +3分",
+            "(基礎) 量增1.2倍",
+            "(加分) 兩年新高 +2分",
+            "(加分) 營收正成長 (+1分)",
+            "(加分) 本益比合理 (+1分)"
+          ]
+        },
         {
           "code": "1477.TW",
           "name": "聚陽",
@@ -743974,10 +744102,73 @@
             "(加分) 營收正成長 (+1分)",
             "(加分) 本益比合理 (+1分)"
           ]
+        },
+        {
+          "code": "3661.TW",
+          "name": "世芯-KY",
+          "region": "TW",
+          "price": 4495.0,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": []
+          },
+          "score": 3,
+          "reasons": [
+            "(基礎) 創季新高 +3分",
+            "(基礎) 量增1.2倍"
+          ]
+        },
+        {
+          "code": "3704.TW",
+          "name": "合勤控",
+          "region": "TW",
+          "price": 44.55,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": []
+          },
+          "score": 3,
+          "reasons": [
+            "(基礎) 創季新高 +3分",
+            "(基礎) 量增1.2倍"
+          ]
         }
       ],
       "day_trading": [],
-      "doji_rise": [],
+      "doji_rise": [
+        {
+          "code": "4916.TW",
+          "name": "事欣科",
+          "region": "TW",
+          "price": 105.0,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": []
+          },
+          "score": 70,
+          "pattern": "標準十字星",
+          "vol_ratio": 86.9,
+          "vol_avg_val": 32.6,
+          "trend": "多頭整理",
+          "reasons": [
+            "結構+十字星成立 (60分)",
+            "流動性極佳 (+5)",
+            "量能平穩 (+5)"
+          ]
+        }
+      ],
       "macd_turn_red": [
         {
           "code": "2345.TW",
@@ -743986,7 +744177,7 @@
           "price": 1700.0,
           "date": "2026-12-16",
           "fundamentals": {
-            "pe": 23.529411,
+            "pe": 21.938314,
             "growth": 0.669,
             "rev_yoy": 0.655,
             "rev_qoq": null,
@@ -744190,6 +744381,125 @@
           ]
         },
         {
+          "code": "3025.TW",
+          "name": "星通",
+          "region": "TW",
+          "price": 51.0,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 102266000.0,
+                "qoq": -0.24131637906731754
+              },
+              {
+                "date": "2026-06",
+                "revenue": 134794000.0,
+                "qoq": 0.08891886870188308
+              },
+              {
+                "date": "2026-03",
+                "revenue": 123787000.0,
+                "qoq": -0.6228857449245693
+              },
+              {
+                "date": "2025-12",
+                "revenue": 328248000.0,
+                "qoq": 0.9246889402272701
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第1天",
+          "macd_day": 1,
+          "macd_label": "第1天",
+          "cross_date": "2026-12-16",
+          "dif": -1.7392,
+          "macd_signal": -1.7842,
+          "histogram": 0.0451,
+          "histogram_prev": -0.2861,
+          "histogram_cross": 0.0451,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.8735
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.7578
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.6324
+            },
+            {
+              "date": "2026-12-15",
+              "value": -0.2861
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.0451
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-16 由綠翻紅",
+            "目前為翻紅第1天，柱狀體 0.0451"
+          ]
+        },
+        {
+          "code": "4155.TW",
+          "name": "訊映",
+          "region": "TW",
+          "price": 17.7,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": []
+          },
+          "pattern": "MACD翻紅第1天",
+          "macd_day": 1,
+          "macd_label": "第1天",
+          "cross_date": "2026-12-16",
+          "dif": 0.2783,
+          "macd_signal": 0.2544,
+          "histogram": 0.024,
+          "histogram_prev": -0.0355,
+          "histogram_cross": 0.024,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.1548
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.0931
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.0458
+            },
+            {
+              "date": "2026-12-15",
+              "value": -0.0355
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.024
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-16 由綠翻紅",
+            "目前為翻紅第1天，柱狀體 0.024"
+          ]
+        },
+        {
           "code": "1338.TW",
           "name": "廣華-KY",
           "region": "TW",
@@ -744260,13 +744570,272 @@
           ]
         },
         {
+          "code": "2528.TW",
+          "name": "皇普",
+          "region": "TW",
+          "price": 16.95,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 11.078432,
+            "growth": -0.368,
+            "rev_yoy": -0.659,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 1900471000.0,
+                "qoq": 0.1459099345063739
+              },
+              {
+                "date": "2026-06",
+                "revenue": 1658482000.0,
+                "qoq": 160.26818358615324
+              },
+              {
+                "date": "2026-03",
+                "revenue": 10284000.0,
+                "qoq": -0.992726259377743
+              },
+              {
+                "date": "2025-12",
+                "revenue": 1413853000.0,
+                "qoq": null
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第1天",
+          "macd_day": 1,
+          "macd_label": "第1天",
+          "cross_date": "2026-12-16",
+          "dif": -0.5116,
+          "macd_signal": -0.5174,
+          "histogram": 0.0057,
+          "histogram_prev": -0.0058,
+          "histogram_cross": 0.0057,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.0497
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.0235
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.0047
+            },
+            {
+              "date": "2026-12-15",
+              "value": -0.0058
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.0057
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-16 由綠翻紅",
+            "目前為翻紅第1天，柱狀體 0.0057"
+          ]
+        },
+        {
+          "code": "5007.TW",
+          "name": "三星",
+          "region": "TW",
+          "price": 56.0,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": []
+          },
+          "pattern": "MACD翻紅第1天",
+          "macd_day": 1,
+          "macd_label": "第1天",
+          "cross_date": "2026-12-16",
+          "dif": -0.057,
+          "macd_signal": -0.06,
+          "histogram": 0.003,
+          "histogram_prev": -0.0177,
+          "histogram_cross": 0.003,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.1
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.0688
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.0415
+            },
+            {
+              "date": "2026-12-15",
+              "value": -0.0177
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.003
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-16 由綠翻紅",
+            "目前為翻紅第1天，柱狀體 0.003"
+          ]
+        },
+        {
+          "code": "2939.TW",
+          "name": "永邑-KY",
+          "region": "TW",
+          "price": 29.45,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 61953000.0,
+                "qoq": -0.11639615483355678
+              },
+              {
+                "date": "2026-06",
+                "revenue": 70114000.0,
+                "qoq": -0.08031533245012265
+              },
+              {
+                "date": "2026-03",
+                "revenue": 76237000.0,
+                "qoq": -0.019661548748810535
+              },
+              {
+                "date": "2025-12",
+                "revenue": 77766000.0,
+                "qoq": 0.22649633309675893
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第2天",
+          "macd_day": 2,
+          "macd_label": "第2天",
+          "cross_date": "2026-12-15",
+          "dif": 0.6965,
+          "macd_signal": 0.2864,
+          "histogram": 0.41,
+          "histogram_prev": 0.0741,
+          "histogram_cross": 0.0741,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.2584
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.2656
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.1524
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0.0741
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.41
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-15 由綠翻紅",
+            "目前為翻紅第2天，柱狀體 0.41"
+          ]
+        },
+        {
+          "code": "2397.TW",
+          "name": "友通",
+          "region": "TW",
+          "price": 61.2,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 18.37838,
+            "growth": 0.947,
+            "rev_yoy": 0.44,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 3819060000.0,
+                "qoq": 0.030017290749166006
+              },
+              {
+                "date": "2026-06",
+                "revenue": 3707763000.0,
+                "qoq": 0.22343704835854936
+              },
+              {
+                "date": "2026-03",
+                "revenue": 3030612000.0,
+                "qoq": 0.1637115131184857
+              },
+              {
+                "date": "2025-12",
+                "revenue": 2604264000.0,
+                "qoq": -0.01771257351321503
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第2天",
+          "macd_day": 2,
+          "macd_label": "第2天",
+          "cross_date": "2026-12-15",
+          "dif": -0.2702,
+          "macd_signal": -0.4467,
+          "histogram": 0.1765,
+          "histogram_prev": 0.0022,
+          "histogram_cross": 0.0022,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.6307
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.417
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.1868
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0.0022
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.1765
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-15 由綠翻紅",
+            "目前為翻紅第2天，柱狀體 0.1765"
+          ]
+        },
+        {
           "code": "1603.TW",
           "name": "華電",
           "region": "TW",
           "price": 30.15,
           "date": "2026-12-16",
           "fundamentals": {
-            "pe": 9.788961,
+            "pe": 9.601911,
             "growth": 0.242,
             "rev_yoy": 0.161,
             "rev_qoq": null,
@@ -744327,6 +744896,286 @@
           "reasons": [
             "MACD(21,55,89) 柱狀體於 2026-12-15 由綠翻紅",
             "目前為翻紅第2天，柱狀體 0.1203"
+          ]
+        },
+        {
+          "code": "2712.TW",
+          "name": "遠雄來",
+          "region": "TW",
+          "price": 11.95,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": 0.314,
+            "rev_yoy": 0.084,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 201892000.0,
+                "qoq": 0.5251865953524915
+              },
+              {
+                "date": "2026-06",
+                "revenue": 132372000.0,
+                "qoq": 0.057546197540924666
+              },
+              {
+                "date": "2026-03",
+                "revenue": 125169000.0,
+                "qoq": 0.23106958446029013
+              },
+              {
+                "date": "2025-12",
+                "revenue": 101675000.0,
+                "qoq": -0.45397376066677764
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第2天",
+          "macd_day": 2,
+          "macd_label": "第2天",
+          "cross_date": "2026-12-15",
+          "dif": -0.4454,
+          "macd_signal": -0.5055,
+          "histogram": 0.0601,
+          "histogram_prev": 0.0579,
+          "histogram_cross": 0.0579,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.0054
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.0123
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.003
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0.0579
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.0601
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-15 由綠翻紅",
+            "目前為翻紅第2天，柱狀體 0.0601"
+          ]
+        },
+        {
+          "code": "3056.TW",
+          "name": "富華新",
+          "region": "TW",
+          "price": 12.55,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 254283000.0,
+                "qoq": 0.05355988664048128
+              },
+              {
+                "date": "2026-06",
+                "revenue": 241356000.0,
+                "qoq": -0.151723047183903
+              },
+              {
+                "date": "2026-03",
+                "revenue": 284525000.0,
+                "qoq": -0.002891186262484668
+              },
+              {
+                "date": "2025-12",
+                "revenue": 285350000.0,
+                "qoq": 0.49465204228081755
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第2天",
+          "macd_day": 2,
+          "macd_label": "第2天",
+          "cross_date": "2026-12-15",
+          "dif": -0.3261,
+          "macd_signal": -0.3617,
+          "histogram": 0.0357,
+          "histogram_prev": 0.0044,
+          "histogram_cross": 0.0044,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.1035
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.0717
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.0212
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0.0044
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.0357
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-15 由綠翻紅",
+            "目前為翻紅第2天，柱狀體 0.0357"
+          ]
+        },
+        {
+          "code": "2929.TW",
+          "name": "淘帝-KY",
+          "region": "TW",
+          "price": 5.56,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 580445000.0,
+                "qoq": 0.513542337568872
+              },
+              {
+                "date": "2026-06",
+                "revenue": 383501000.0,
+                "qoq": -0.08797292701662096
+              },
+              {
+                "date": "2026-03",
+                "revenue": 420493000.0,
+                "qoq": -0.24652553792342208
+              },
+              {
+                "date": "2025-12",
+                "revenue": 558072000.0,
+                "qoq": 0.44153992395437264
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第2天",
+          "macd_day": 2,
+          "macd_label": "第2天",
+          "cross_date": "2026-12-15",
+          "dif": -0.0693,
+          "macd_signal": -0.0822,
+          "histogram": 0.0129,
+          "histogram_prev": 0.0074,
+          "histogram_cross": 0.0074,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.0143
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.0092
+            },
+            {
+              "date": "2026-12-14",
+              "value": -0.0013
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0.0074
+            },
+            {
+              "date": "2026-12-16",
+              "value": 0.0129
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-15 由綠翻紅",
+            "目前為翻紅第2天，柱狀體 0.0129"
+          ]
+        },
+        {
+          "code": "3596.TW",
+          "name": "智易",
+          "region": "TW",
+          "price": 145.5,
+          "date": "2026-12-16",
+          "fundamentals": {
+            "pe": 999,
+            "growth": null,
+            "rev_yoy": null,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 14642321000.0,
+                "qoq": 0.054746648450679426
+              },
+              {
+                "date": "2026-06",
+                "revenue": 13882311000.0,
+                "qoq": 0.08590299979263331
+              },
+              {
+                "date": "2026-03",
+                "revenue": 12784117000.0,
+                "qoq": -0.016827976463766242
+              },
+              {
+                "date": "2025-12",
+                "revenue": 13002930000.0,
+                "qoq": -0.03413927143417534
+              }
+            ]
+          },
+          "pattern": "MACD翻紅第3天",
+          "macd_day": 3,
+          "macd_label": "第3天",
+          "cross_date": "2026-12-14",
+          "dif": -4.8977,
+          "macd_signal": -6.0224,
+          "histogram": 1.1247,
+          "histogram_prev": 0.6284,
+          "histogram_cross": 0.3193,
+          "hist_sequence": [
+            {
+              "date": "2026-12-10",
+              "value": -0.5466
+            },
+            {
+              "date": "2026-12-11",
+              "value": -0.1785
+            },
+            {
+              "date": "2026-12-14",
+              "value": 0.3193
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0.6284
+            },
+            {
+              "date": "2026-12-16",
+              "value": 1.1247
+            }
+          ],
+          "reasons": [
+            "MACD(21,55,89) 柱狀體於 2026-12-14 由綠翻紅",
+            "目前為翻紅第3天，柱狀體 1.1247"
           ]
         }
       ],
@@ -745191,7 +746040,7 @@
         "title": "Druckenmiller 風格雷達",
         "subtitle": "先看大盤與產業，再找高信念、可快速驗證 thesis 的股票。",
         "disclaimer": "本工具僅把公開投資哲學轉成量化篩選，僅供研究與教育用途，不構成投資建議。",
-        "generatedAt": "2026-12-16 15:47:34",
+        "generatedAt": "2026-12-16 22:53:37",
         "targetDate": "2026-12-16",
         "status": "ok",
         "market": {
@@ -745200,7 +746049,7 @@
           "suggested_exposure": "0%～20%",
           "score": 0,
           "description": "市場廣度偏弱，保留現金比追高更重要。",
-          "breadth": 0.32
+          "breadth": 1.0
         },
         "industries": [
           {
@@ -745249,31 +746098,11 @@
             ]
           },
           {
-            "name": "電機機械-自動化設備",
+            "name": "紡織纖維",
             "score": -12.0,
             "netAmount": 0.0,
             "signals": 1,
             "sources": [
-              "聖杯出場警示"
-            ]
-          },
-          {
-            "name": "資訊服務-資安雲端",
-            "score": -20.0,
-            "netAmount": 0.0,
-            "signals": 3,
-            "sources": [
-              "聖杯過熱",
-              "聖杯出場警示"
-            ]
-          },
-          {
-            "name": "通信網路-網通設備",
-            "score": -20.0,
-            "netAmount": 0.0,
-            "signals": 3,
-            "sources": [
-              "聖杯過熱",
               "聖杯出場警示"
             ]
           }
@@ -745285,7 +746114,7 @@
             "industry": "通信網路業",
             "price": 1700.0,
             "date": "2026-12-16",
-            "score": 61.1,
+            "score": 69.1,
             "scoreParts": [
               {
                 "source": "MACD 翻紅",
@@ -745296,29 +746125,23 @@
                 "points": 45.1
               },
               {
-                "source": "聖杯過熱",
-                "points": -8
-              },
-              {
                 "source": "大盤環境",
                 "points": 0
               }
             ],
             "signals": [
               "MACD 翻紅",
-              "主動 ETF",
-              "聖杯過熱"
+              "主動 ETF"
             ],
             "warnings": [],
             "thesis": [
               "MACD翻紅第1天",
               "營收 YoY > 30%",
               "EPS 高成長",
-              "主動 ETF 同向加碼",
-              "過熱觀察"
+              "主動 ETF 同向加碼"
             ],
             "fundamentals": {
-              "pe": 23.529411,
+              "pe": 21.938314,
               "growth": 0.669,
               "rev_yoy": 0.655,
               "rev_qoq": null,
@@ -745352,8 +746175,74 @@
               "sellCount": 0,
               "netAmount": 357000000
             },
+            "conviction": "觀察核心",
+            "signalCount": 2,
+            "thesisBreak": [
+              "主動 ETF 流向轉為連續賣超",
+              "MACD 柱狀體翻回綠色或突破失敗",
+              "營收 / EPS 成長 thesis 消失"
+            ]
+          },
+          {
+            "code": "2412",
+            "name": "中華電",
+            "industry": null,
+            "price": 173.5,
+            "date": "2026-12-16",
+            "score": 58.0,
+            "scoreParts": [
+              {
+                "source": "動能突破",
+                "points": 44.0
+              },
+              {
+                "source": "基本面改善",
+                "points": 14
+              },
+              {
+                "source": "大盤環境",
+                "points": 0
+              }
+            ],
+            "signals": [
+              "動能突破"
+            ],
+            "warnings": [],
+            "thesis": [
+              "創高後仍有基本面支撐",
+              "營收 YoY > 15%",
+              "EPS 成長"
+            ],
+            "fundamentals": {
+              "pe": 31.893381,
+              "growth": 0.294,
+              "rev_yoy": 0.167,
+              "rev_qoq": null,
+              "quarters": [
+                {
+                  "date": "2026-09",
+                  "revenue": 66943910000.0,
+                  "qoq": 0.1029858029270947
+                },
+                {
+                  "date": "2026-06",
+                  "revenue": 60693356000.0,
+                  "qoq": 0.022106852777615035
+                },
+                {
+                  "date": "2026-03",
+                  "revenue": 59380637000.0,
+                  "qoq": -0.08694953357583292
+                },
+                {
+                  "date": "2025-12",
+                  "revenue": 65035438000.0,
+                  "qoq": 0.13457065220529585
+                }
+              ]
+            },
             "conviction": "小部位試單",
-            "signalCount": 3,
+            "signalCount": 1,
             "thesisBreak": [
               "主動 ETF 流向轉為連續賣超",
               "MACD 柱狀體翻回綠色或突破失敗",
@@ -745393,6 +746282,178 @@
               "netAmount": 520520000
             },
             "conviction": "小部位試單",
+            "signalCount": 1,
+            "thesisBreak": [
+              "主動 ETF 流向轉為連續賣超",
+              "MACD 柱狀體翻回綠色或突破失敗",
+              "營收 / EPS 成長 thesis 消失"
+            ]
+          },
+          {
+            "code": "2471",
+            "name": "資通",
+            "industry": null,
+            "price": 101.0,
+            "date": "2026-12-16",
+            "score": 47.0,
+            "scoreParts": [
+              {
+                "source": "動能突破",
+                "points": 40.0
+              },
+              {
+                "source": "基本面改善",
+                "points": 7
+              },
+              {
+                "source": "大盤環境",
+                "points": 0
+              }
+            ],
+            "signals": [
+              "動能突破"
+            ],
+            "warnings": [],
+            "thesis": [
+              "創高後仍有基本面支撐",
+              "營收正成長",
+              "估值未過熱"
+            ],
+            "fundamentals": {
+              "pe": 20.486816,
+              "growth": 0.123,
+              "rev_yoy": 0.048,
+              "rev_qoq": null,
+              "quarters": [
+                {
+                  "date": "2026-09",
+                  "revenue": 257838000.0,
+                  "qoq": 0.06282873584065689
+                },
+                {
+                  "date": "2026-06",
+                  "revenue": 242596000.0,
+                  "qoq": 0.044488360177901774
+                },
+                {
+                  "date": "2026-03",
+                  "revenue": 232263000.0,
+                  "qoq": -0.05554584158456102
+                },
+                {
+                  "date": "2025-09",
+                  "revenue": 245923000.0,
+                  "qoq": 0.04634282286166506
+                }
+              ]
+            },
+            "conviction": "只觀察",
+            "signalCount": 1,
+            "thesisBreak": [
+              "主動 ETF 流向轉為連續賣超",
+              "MACD 柱狀體翻回綠色或突破失敗",
+              "營收 / EPS 成長 thesis 消失"
+            ]
+          },
+          {
+            "code": "2849",
+            "name": "安泰銀",
+            "industry": null,
+            "price": 17.3,
+            "date": "2026-12-16",
+            "score": 47.0,
+            "scoreParts": [
+              {
+                "source": "動能突破",
+                "points": 40.0
+              },
+              {
+                "source": "基本面改善",
+                "points": 7
+              },
+              {
+                "source": "大盤環境",
+                "points": 0
+              }
+            ],
+            "signals": [
+              "動能突破"
+            ],
+            "warnings": [],
+            "thesis": [
+              "創高後仍有基本面支撐",
+              "營收正成長",
+              "估值未過熱"
+            ],
+            "fundamentals": {
+              "pe": 20.116278,
+              "growth": 0.0,
+              "rev_yoy": 0.108,
+              "rev_qoq": null,
+              "quarters": [
+                {
+                  "date": "2026-03",
+                  "revenue": 1593172000.0,
+                  "qoq": 0.031183960056776955
+                },
+                {
+                  "date": "2025-12",
+                  "revenue": 1544993000.0,
+                  "qoq": 0.05373672422118614
+                },
+                {
+                  "date": "2025-09",
+                  "revenue": 1466204000.0,
+                  "qoq": 0.05679596080452355
+                },
+                {
+                  "date": "2025-06",
+                  "revenue": 1387405000.0,
+                  "qoq": 0.01571222225231946
+                }
+              ]
+            },
+            "conviction": "只觀察",
+            "signalCount": 1,
+            "thesisBreak": [
+              "主動 ETF 流向轉為連續賣超",
+              "MACD 柱狀體翻回綠色或突破失敗",
+              "營收 / EPS 成長 thesis 消失"
+            ]
+          },
+          {
+            "code": "2454",
+            "name": "聯發科",
+            "industry": "半導體業",
+            "price": null,
+            "date": "2026-12-16",
+            "score": 44.9,
+            "scoreParts": [
+              {
+                "source": "主動 ETF",
+                "points": 44.9
+              },
+              {
+                "source": "大盤環境",
+                "points": 0
+              }
+            ],
+            "signals": [
+              "主動 ETF"
+            ],
+            "warnings": [],
+            "thesis": [
+              "主動 ETF 同向加碼"
+            ],
+            "fundamentals": {},
+            "activeEtf": {
+              "side": "buy",
+              "etfCount": 3,
+              "buyCount": 3,
+              "sellCount": 0,
+              "netAmount": 347490000
+            },
+            "conviction": "只觀察",
             "signalCount": 1,
             "thesisBreak": [
               "主動 ETF 流向轉為連續賣超",
@@ -745547,6 +746608,46 @@
             ]
           },
           {
+            "code": "6285",
+            "name": "啟碁",
+            "industry": "通信網路業",
+            "price": null,
+            "date": "2026-12-16",
+            "score": 39.5,
+            "scoreParts": [
+              {
+                "source": "主動 ETF",
+                "points": 39.5
+              },
+              {
+                "source": "大盤環境",
+                "points": 0
+              }
+            ],
+            "signals": [
+              "主動 ETF"
+            ],
+            "warnings": [],
+            "thesis": [
+              "主動 ETF 同向加碼"
+            ],
+            "fundamentals": {},
+            "activeEtf": {
+              "side": "buy",
+              "etfCount": 3,
+              "buyCount": 3,
+              "sellCount": 0,
+              "netAmount": 75330000
+            },
+            "conviction": "只觀察",
+            "signalCount": 1,
+            "thesisBreak": [
+              "主動 ETF 流向轉為連續賣超",
+              "MACD 柱狀體翻回綠色或突破失敗",
+              "營收 / EPS 成長 thesis 消失"
+            ]
+          },
+          {
             "code": "3105",
             "name": "穩懋",
             "industry": "半導體業",
@@ -745585,100 +746686,6 @@
               "MACD 柱狀體翻回綠色或突破失敗",
               "營收 / EPS 成長 thesis 消失"
             ]
-          },
-          {
-            "code": "6285",
-            "name": "啟碁",
-            "industry": "通信網路業",
-            "price": 232.5,
-            "date": "2026-12-16",
-            "score": 31.5,
-            "scoreParts": [
-              {
-                "source": "主動 ETF",
-                "points": 39.5
-              },
-              {
-                "source": "聖杯過熱",
-                "points": -8
-              },
-              {
-                "source": "大盤環境",
-                "points": 0
-              }
-            ],
-            "signals": [
-              "主動 ETF",
-              "聖杯過熱"
-            ],
-            "warnings": [],
-            "thesis": [
-              "主動 ETF 同向加碼",
-              "過熱觀察"
-            ],
-            "fundamentals": {},
-            "activeEtf": {
-              "side": "buy",
-              "etfCount": 3,
-              "buyCount": 3,
-              "sellCount": 0,
-              "netAmount": 75330000
-            },
-            "conviction": "只觀察",
-            "signalCount": 2,
-            "thesisBreak": [
-              "主動 ETF 流向轉為連續賣超",
-              "MACD 柱狀體翻回綠色或突破失敗",
-              "營收 / EPS 成長 thesis 消失"
-            ]
-          },
-          {
-            "code": "2454",
-            "name": "聯發科",
-            "industry": "半導體業",
-            "price": 3510.0,
-            "date": "2026-12-16",
-            "score": 20.9,
-            "scoreParts": [
-              {
-                "source": "主動 ETF",
-                "points": 44.9
-              },
-              {
-                "source": "聖杯出場警示",
-                "points": -24
-              },
-              {
-                "source": "大盤環境",
-                "points": 0
-              }
-            ],
-            "signals": [
-              "主動 ETF",
-              "聖杯出場警示"
-            ],
-            "warnings": [
-              "聖杯已列出出場警示"
-            ],
-            "thesis": [
-              "主動 ETF 同向加碼",
-              "出場警示"
-            ],
-            "fundamentals": {},
-            "activeEtf": {
-              "side": "buy",
-              "etfCount": 3,
-              "buyCount": 3,
-              "sellCount": 0,
-              "netAmount": 347490000
-            },
-            "conviction": "只觀察",
-            "signalCount": 2,
-            "thesisBreak": [
-              "主動 ETF 流向轉為連續賣超",
-              "MACD 柱狀體翻回綠色或突破失敗",
-              "營收 / EPS 成長 thesis 消失"
-            ]
           }
         ],
         "principles": [
@@ -745696,22 +746703,15 @@
         "title": "台股聖杯雷達",
         "subtitle": "大盤決定倉位，產業決定方向，個股決定進場，風控決定能不能活下來。",
         "disclaimer": "本工具僅供研究與教育用途，不構成投資建議。",
-        "generatedAt": "2026-12-16 15:47:34",
+        "generatedAt": "2026-12-16 22:53:37",
         "targetDate": "2026-12-16",
         "dataSource": "twstock universe + yfinance history",
         "market": {
-          "state": "Bear",
-          "label": "空頭防守",
+          "state": "Unknown",
+          "label": "資料不足",
           "suggested_exposure": "0%～10%",
-          "description": "指數低於 MA120，資金以防守和等待為主。",
-          "risk_note": "本工具僅供研究與教育用途，不構成投資建議。",
-          "close": 36866.52,
-          "ma20": 38857.78,
-          "ma60": 43561.09,
-          "ma120": 44356.92,
-          "volume_ma5": 2471540.0,
-          "volume_ma20": 3675125.0,
-          "volume_status": "量能偏弱"
+          "description": "大盤資料不足 120 日，暫以防守處理。",
+          "risk_note": "等待資料補齊後再提高部位。"
         },
         "riskConfig": {
           "capital": 1000000,
@@ -745722,4658 +746722,85 @@
         },
         "industries": [
           {
-            "industry": "資訊服務-資安雲端",
+            "industry": "紡織纖維",
             "baseIndustries": [
-              "資訊服務業"
+              "紡織纖維"
             ],
-            "return5": 0.09350453324040862,
-            "return20": 0.39616715213417875,
-            "return60": 0.44551311981314246,
-            "volumeRatio": 1.2110290332981037,
-            "relativeStrength20": 0.4789734231784856,
-            "stockCount": 5,
-            "industryScore": 99.7,
+            "return5": -0.0076923370361328125,
+            "return20": 0.040322581885632605,
+            "return60": -0.07526883190618305,
+            "volumeRatio": 0.5809414143683649,
+            "relativeStrength20": 0.040322581885632605,
+            "stockCount": 1,
+            "industryScore": 100.0,
             "status": "主流強勢",
             "rank": 1
-          },
-          {
-            "industry": "通信網路-網通設備",
-            "baseIndustries": [
-              "通信網路業"
-            ],
-            "return5": 0.06012737028231327,
-            "return20": 0.07289701194001805,
-            "return60": -0.0578470805366132,
-            "volumeRatio": 1.1587700853725673,
-            "relativeStrength20": 0.15570328298432487,
-            "stockCount": 6,
-            "industryScore": 96.3,
-            "status": "主流強勢",
-            "rank": 2
-          },
-          {
-            "industry": "電機機械-自動化設備",
-            "baseIndustries": [
-              "電機機械"
-            ],
-            "return5": -0.005712343939534624,
-            "return20": 0.018790849673202617,
-            "return60": -0.04045649240157248,
-            "volumeRatio": 1.071426380047095,
-            "relativeStrength20": 0.10159712071750945,
-            "stockCount": 2,
-            "industryScore": 91.3,
-            "status": "主流強勢",
-            "rank": 3
-          },
-          {
-            "industry": "生技醫療-製藥",
-            "baseIndustries": [
-              "生技醫療業"
-            ],
-            "return5": 0.019895108434369917,
-            "return20": -0.010533287733199507,
-            "return60": -0.08213813094639508,
-            "volumeRatio": 1.0285429102290888,
-            "relativeStrength20": 0.07227298331110735,
-            "stockCount": 8,
-            "industryScore": 88.6,
-            "status": "主流強勢",
-            "rank": 4
-          },
-          {
-            "industry": "生技醫療業",
-            "baseIndustries": [
-              "生技醫療業"
-            ],
-            "return5": 0.004695161061983985,
-            "return20": -0.0005071869344799827,
-            "return60": -0.11256991612507149,
-            "volumeRatio": 1.1707880409050677,
-            "relativeStrength20": 0.08229908410982686,
-            "stockCount": 8,
-            "industryScore": 86.2,
-            "status": "主流強勢",
-            "rank": 5
-          },
-          {
-            "industry": "鋼鐵工業",
-            "baseIndustries": [
-              "鋼鐵工業"
-            ],
-            "return5": 0.015508548068347453,
-            "return20": -0.039912778426944066,
-            "return60": 0.002973605423922056,
-            "volumeRatio": 1.1841966924350364,
-            "relativeStrength20": 0.04289349261736279,
-            "stockCount": 8,
-            "industryScore": 85.6,
-            "status": "主流強勢",
-            "rank": 6
-          },
-          {
-            "industry": "資訊服務業",
-            "baseIndustries": [
-              "資訊服務業"
-            ],
-            "return5": 0.0117260658307375,
-            "return20": -0.020188445879686368,
-            "return60": 0.006856357929362504,
-            "volumeRatio": 0.8608430720292892,
-            "relativeStrength20": 0.06261782516462049,
-            "stockCount": 8,
-            "industryScore": 85.6,
-            "status": "主流強勢",
-            "rank": 7
-          },
-          {
-            "industry": "半導體-IC設計",
-            "baseIndustries": [
-              "半導體業"
-            ],
-            "return5": 0.004415440620719507,
-            "return20": 0.050038550602895346,
-            "return60": -0.10878693091664303,
-            "volumeRatio": 0.8290220953991714,
-            "relativeStrength20": 0.13284482164720218,
-            "stockCount": 8,
-            "industryScore": 83.7,
-            "status": "主流強勢",
-            "rank": 8
           },
           {
             "industry": "數位雲端",
             "baseIndustries": [
               "數位雲端"
             ],
-            "return5": -0.017053512344186648,
-            "return20": 0.001234645144657297,
-            "return60": -0.07564367414165946,
-            "volumeRatio": 1.1256253997637835,
-            "relativeStrength20": 0.08404091618896414,
-            "stockCount": 8,
-            "industryScore": 82.2,
-            "status": "主流強勢",
-            "rank": 9
-          },
-          {
-            "industry": "電機機械",
-            "baseIndustries": [
-              "電機機械"
-            ],
-            "return5": 0.010539307957573065,
-            "return20": 0.017078197319654334,
-            "return60": -0.14514230137412307,
-            "volumeRatio": 0.8315367678670719,
-            "relativeStrength20": 0.09988446836396118,
-            "stockCount": 8,
-            "industryScore": 79.9,
-            "status": "轉強觀察",
-            "rank": 10
-          }
-        ],
-        "usIndustries": [
-          {
-            "symbol": "XLC",
-            "name": "美股通訊服務",
-            "mappedIndustries": [
-              "通信網路-網通設備",
-              "通信網路-射頻天線"
-            ],
-            "return5": -0.037587548915425414,
-            "return20": 0.01800300783400943,
-            "return60": -0.056152559398798596,
-            "volumeRatio": 0.9266250938244264,
-            "relativeStrength20": 0.07507251203044724,
-            "industryScore": 83.5,
-            "status": "主流強勢",
-            "rank": 1
-          },
-          {
-            "symbol": "XLY",
-            "name": "美股非必需消費",
-            "mappedIndustries": [
-              "汽車工業",
-              "貿易百貨業",
-              "觀光餐旅"
-            ],
-            "return5": -0.032216623817373564,
-            "return20": -0.035439808539331874,
-            "return60": 0.005519408057341422,
-            "volumeRatio": 0.7716224781368477,
-            "relativeStrength20": 0.02162969565710593,
-            "industryScore": 72.5,
-            "status": "轉強觀察",
+            "return5": -0.021978058830548916,
+            "return20": -0.17080745611419768,
+            "return60": -0.34344263545802384,
+            "volumeRatio": 0.3551176739816443,
+            "relativeStrength20": -0.17080745611419768,
+            "stockCount": 1,
+            "industryScore": 0.0,
+            "status": "弱勢避開",
             "rank": 2
-          },
-          {
-            "symbol": "XLP",
-            "name": "美股民生消費",
-            "mappedIndustries": [
-              "食品工業",
-              "貿易百貨業"
-            ],
-            "return5": -0.039239498208064834,
-            "return20": -0.03997482449931577,
-            "return60": 0.06133081239630392,
-            "volumeRatio": 0.8015186067254246,
-            "relativeStrength20": 0.017094679697122035,
-            "industryScore": 68.0,
-            "status": "轉強觀察",
-            "rank": 3
-          },
-          {
-            "symbol": "IGV",
-            "name": "美股軟體",
-            "mappedIndustries": [
-              "資訊服務-資安雲端"
-            ],
-            "return5": -0.04109457200590364,
-            "return20": 0.013891809700551438,
-            "return60": -0.09067915976745462,
-            "volumeRatio": 0.9565678974933853,
-            "relativeStrength20": 0.07096131389698924,
-            "industryScore": 65.0,
-            "status": "轉強觀察",
-            "rank": 4
-          },
-          {
-            "symbol": "XLI",
-            "name": "美股工業",
-            "mappedIndustries": [
-              "電機機械-工具機",
-              "電機機械-自動化設備",
-              "航運-散裝航空"
-            ],
-            "return5": -0.056353066181127384,
-            "return20": -0.034415770372960924,
-            "return60": -0.06571916462455915,
-            "volumeRatio": 0.9490270796163702,
-            "relativeStrength20": 0.02265373382347688,
-            "industryScore": 61.0,
-            "status": "中性",
-            "rank": 5
-          },
-          {
-            "symbol": "XLV",
-            "name": "美股醫療",
-            "mappedIndustries": [
-              "生技醫療-製藥",
-              "生技醫療-醫材通路"
-            ],
-            "return5": -0.04085737776282789,
-            "return20": -0.048261726281022835,
-            "return60": 0.037730317765248884,
-            "volumeRatio": 0.8248962952225309,
-            "relativeStrength20": 0.008807777915414969,
-            "industryScore": 57.5,
-            "status": "中性",
-            "rank": 6
-          },
-          {
-            "symbol": "XLK",
-            "name": "美股科技",
-            "mappedIndustries": [
-              "半導體-IC設計",
-              "半導體-晶圓代工",
-              "電腦週邊-伺服器AI",
-              "資訊服務-資安雲端",
-              "電子零組件-PCB"
-            ],
-            "return5": -0.03978363952719853,
-            "return20": -0.053840460504026064,
-            "return60": -0.21297193734062023,
-            "volumeRatio": 0.7723884105147795,
-            "relativeStrength20": 0.00322904369241174,
-            "industryScore": 36.5,
-            "status": "弱勢避開",
-            "rank": 7
-          },
-          {
-            "symbol": "XLB",
-            "name": "美股原物料",
-            "mappedIndustries": [
-              "鋼鐵-上游原料",
-              "鋼鐵-不鏽鋼扣件",
-              "水泥工業",
-              "玻璃陶瓷"
-            ],
-            "return5": -0.07329081225205941,
-            "return20": -0.056156560457661625,
-            "return60": -0.05036608411690775,
-            "volumeRatio": 1.0244546653274322,
-            "relativeStrength20": 0.0009129437387761785,
-            "industryScore": 34.5,
-            "status": "弱勢避開",
-            "rank": 8
-          },
-          {
-            "symbol": "XLF",
-            "name": "美股金融",
-            "mappedIndustries": [
-              "金融-金控銀行",
-              "金融-證券期貨",
-              "金融-保險"
-            ],
-            "return5": -0.0589858077651895,
-            "return20": -0.07333102147660535,
-            "return60": -0.034945272667672826,
-            "volumeRatio": 1.105524687867441,
-            "relativeStrength20": -0.016261517280167545,
-            "industryScore": 33.5,
-            "status": "弱勢避開",
-            "rank": 9
-          },
-          {
-            "symbol": "SMH",
-            "name": "美股半導體",
-            "mappedIndustries": [
-              "半導體-晶圓代工",
-              "半導體-IC設計",
-              "半導體-封測",
-              "半導體-設備材料",
-              "半導體-矽晶圓"
-            ],
-            "return5": -0.02279924117850402,
-            "return20": -0.07449466081678993,
-            "return60": -0.29900734730787104,
-            "volumeRatio": 0.8217725067871408,
-            "relativeStrength20": -0.017425156620352128,
-            "industryScore": 27.0,
-            "status": "弱勢避開",
-            "rank": 10
           }
         ],
-        "usTaiwanMatches": [
-          {
-            "symbol": "XLC",
-            "name": "美股通訊服務",
-            "rank": 1,
-            "industryScore": 83.5,
-            "status": "主流強勢",
-            "return5": -3.76,
-            "return20": 1.8,
-            "return60": -5.62,
-            "relativeStrength20": 7.51,
-            "volumeRatio": 0.93,
-            "mappedIndustries": [
-              "通信網路-射頻天線",
-              "通信網路-網通設備"
-            ],
-            "stocks": [
-              {
-                "code": "3025.TW",
-                "name": "星通",
-                "industry": "通信網路-網通設備",
-                "baseIndustry": "通信網路業",
-                "close": 51.0,
-                "date": "2026-12-16",
-                "return5": 7.94,
-                "return20": 12.58,
-                "return60": -0.39,
-                "relativeStrength20": 20.86,
-                "volumeRatio": 1.99,
-                "score": 66.7,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 44.7,
-                "ma60": 49.85
-              },
-              {
-                "code": "5388.TW",
-                "name": "中磊",
-                "industry": "通信網路-網通設備",
-                "baseIndustry": "通信網路業",
-                "close": 74.1,
-                "date": "2026-12-16",
-                "return5": 6.93,
-                "return20": 3.06,
-                "return60": 0.27,
-                "relativeStrength20": 11.34,
-                "volumeRatio": 1.37,
-                "score": 63.1,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 69.56,
-                "ma60": 71.08
-              },
-              {
-                "code": "2345.TW",
-                "name": "智邦",
-                "industry": "通信網路-網通設備",
-                "baseIndustry": "通信網路業",
-                "close": 1700.0,
-                "date": "2026-12-16",
-                "return5": 2.41,
-                "return20": 19.72,
-                "return60": -5.56,
-                "relativeStrength20": 28.0,
-                "volumeRatio": 1.04,
-                "score": 60.3,
-                "signal": "過熱觀察",
-                "action": "過熱勿追",
-                "ma20": 1547.83,
-                "ma60": 1689.94
-              },
-              {
-                "code": "3596.TW",
-                "name": "智易",
-                "industry": "通信網路-射頻天線",
-                "baseIndustry": "通信網路業",
-                "close": 145.5,
-                "date": "2026-12-16",
-                "return5": 5.43,
-                "return20": 6.59,
-                "return60": -5.52,
-                "relativeStrength20": 14.87,
-                "volumeRatio": 0.89,
-                "score": 59.1,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 137.82,
-                "ma60": 146.12
-              },
-              {
-                "code": "4906.TW",
-                "name": "正文",
-                "industry": "通信網路-網通設備",
-                "baseIndustry": "通信網路業",
-                "close": 31.65,
-                "date": "2026-12-16",
-                "return5": 0.64,
-                "return20": -0.47,
-                "return60": -12.33,
-                "relativeStrength20": 7.81,
-                "volumeRatio": 0.8,
-                "score": 55.7,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 30.46,
-                "ma60": 35.99
-              },
-              {
-                "code": "6285.TW",
-                "name": "啟碁",
-                "industry": "通信網路-網通設備",
-                "baseIndustry": "通信網路業",
-                "close": 232.5,
-                "date": "2026-12-16",
-                "return5": 17.72,
-                "return20": 15.1,
-                "return60": 2.65,
-                "relativeStrength20": 23.38,
-                "volumeRatio": 0.97,
-                "score": 52.0,
-                "signal": "過熱觀察",
-                "action": "過熱勿追",
-                "ma20": 201.22,
-                "ma60": 216.62
-              },
-              {
-                "code": "2419.TW",
-                "name": "仲琦",
-                "industry": "通信網路-網通設備",
-                "baseIndustry": "通信網路業",
-                "close": 22.5,
-                "date": "2026-12-16",
-                "return5": 0.45,
-                "return20": -6.25,
-                "return60": -19.35,
-                "relativeStrength20": 2.03,
-                "volumeRatio": 0.79,
-                "score": 47.9,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 22.66,
-                "ma60": 25.48
-              },
-              {
-                "code": "2455.TW",
-                "name": "全新",
-                "industry": "通信網路-射頻天線",
-                "baseIndustry": "通信網路業",
-                "close": 289.5,
-                "date": "2026-12-16",
-                "return5": -10.65,
-                "return20": -11.33,
-                "return60": -45.79,
-                "relativeStrength20": -3.05,
-                "volumeRatio": 0.74,
-                "score": 38.5,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 308.62,
-                "ma60": 418.63
-              }
-            ]
-          },
-          {
-            "symbol": "XLY",
-            "name": "美股非必需消費",
-            "rank": 2,
-            "industryScore": 72.5,
-            "status": "轉強觀察",
-            "return5": -3.22,
-            "return20": -3.54,
-            "return60": 0.55,
-            "relativeStrength20": 2.16,
-            "volumeRatio": 0.77,
-            "mappedIndustries": [
-              "汽車工業",
-              "觀光餐旅",
-              "貿易百貨業"
-            ],
-            "stocks": [
-              {
-                "code": "1259.TWO",
-                "name": "安心",
-                "industry": "觀光餐旅",
-                "baseIndustry": "觀光餐旅",
-                "close": 72.5,
-                "date": "2026-12-16",
-                "return5": -1.89,
-                "return20": 5.84,
-                "return60": 12.4,
-                "relativeStrength20": 14.12,
-                "volumeRatio": 0.85,
-                "score": 86.6,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 70.21,
-                "ma60": 67.3
-              },
-              {
-                "code": "1319.TW",
-                "name": "東陽",
-                "industry": "汽車工業",
-                "baseIndustry": "汽車工業",
-                "close": 70.7,
-                "date": "2026-12-16",
-                "return5": 3.36,
-                "return20": 1.58,
-                "return60": -11.51,
-                "relativeStrength20": 9.86,
-                "volumeRatio": 1.09,
-                "score": 58.4,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 67.72,
-                "ma60": 74.61
-              },
-              {
-                "code": "2719.TWO",
-                "name": "燦星旅",
-                "industry": "觀光餐旅",
-                "baseIndustry": "觀光餐旅",
-                "close": 18.3,
-                "date": "2026-12-16",
-                "return5": 2.52,
-                "return20": 5.78,
-                "return60": -6.15,
-                "relativeStrength20": 14.06,
-                "volumeRatio": 1.0,
-                "score": 57.8,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 17.37,
-                "ma60": 18.35
-              },
-              {
-                "code": "2732.TWO",
-                "name": "六角",
-                "industry": "觀光餐旅",
-                "baseIndustry": "觀光餐旅",
-                "close": 60.0,
-                "date": "2026-12-16",
-                "return5": 1.69,
-                "return20": 6.76,
-                "return60": -4.46,
-                "relativeStrength20": 15.04,
-                "volumeRatio": 0.99,
-                "score": 57.7,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 58.41,
-                "ma60": 60.4
-              },
-              {
-                "code": "2908.TW",
-                "name": "特力",
-                "industry": "貿易百貨業",
-                "baseIndustry": "貿易百貨業",
-                "close": 21.9,
-                "date": "2026-12-16",
-                "return5": 0.46,
-                "return20": 0.69,
-                "return60": -0.9,
-                "relativeStrength20": 8.97,
-                "volumeRatio": 1.07,
-                "score": 57.2,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 21.88,
-                "ma60": 21.92
-              },
-              {
-                "code": "1521.TW",
-                "name": "大億",
-                "industry": "汽車工業",
-                "baseIndustry": "汽車工業",
-                "close": 23.7,
-                "date": "2026-12-16",
-                "return5": -2.07,
-                "return20": -1.04,
-                "return60": -5.77,
-                "relativeStrength20": 7.24,
-                "volumeRatio": 1.0,
-                "score": 53.6,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 24.1,
-                "ma60": 24.81
-              },
-              {
-                "code": "1338.TW",
-                "name": "廣華-KY",
-                "industry": "汽車工業",
-                "baseIndustry": "汽車工業",
-                "close": 13.45,
-                "date": "2026-12-16",
-                "return5": 1.51,
-                "return20": -0.74,
-                "return60": -6.27,
-                "relativeStrength20": 7.54,
-                "volumeRatio": 0.79,
-                "score": 53.0,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 13.07,
-                "ma60": 13.91
-              },
-              {
-                "code": "1268.TWO",
-                "name": "漢來美食",
-                "industry": "觀光餐旅",
-                "baseIndustry": "觀光餐旅",
-                "close": 164.5,
-                "date": "2026-12-16",
-                "return5": -1.2,
-                "return20": -1.79,
-                "return60": -4.91,
-                "relativeStrength20": 6.49,
-                "volumeRatio": 0.71,
-                "score": 50.6,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 166.1,
-                "ma60": 172.15
-              }
-            ]
-          },
-          {
-            "symbol": "XLP",
-            "name": "美股民生消費",
-            "rank": 3,
-            "industryScore": 68.0,
-            "status": "轉強觀察",
-            "return5": -3.92,
-            "return20": -4.0,
-            "return60": 6.13,
-            "relativeStrength20": 1.71,
-            "volumeRatio": 0.8,
-            "mappedIndustries": [
-              "貿易百貨業",
-              "食品工業"
-            ],
-            "stocks": [
-              {
-                "code": "1294.TWO",
-                "name": "漢田生技",
-                "industry": "食品工業",
-                "baseIndustry": "食品工業",
-                "close": 49.5,
-                "date": "2026-12-16",
-                "return5": 7.49,
-                "return20": 14.45,
-                "return60": -3.88,
-                "relativeStrength20": 22.73,
-                "volumeRatio": 1.94,
-                "score": 63.6,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 45.86,
-                "ma60": 47.5
-              },
-              {
-                "code": "1264.TWO",
-                "name": "德麥",
-                "industry": "食品工業",
-                "baseIndustry": "食品工業",
-                "close": 249.5,
-                "date": "2026-12-16",
-                "return5": 2.67,
-                "return20": 1.84,
-                "return60": 2.04,
-                "relativeStrength20": 10.12,
-                "volumeRatio": 1.92,
-                "score": 63.6,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 246.53,
-                "ma60": 245.5
-              },
-              {
-                "code": "2908.TW",
-                "name": "特力",
-                "industry": "貿易百貨業",
-                "baseIndustry": "貿易百貨業",
-                "close": 21.9,
-                "date": "2026-12-16",
-                "return5": 0.46,
-                "return20": 0.69,
-                "return60": -0.9,
-                "relativeStrength20": 8.97,
-                "volumeRatio": 1.07,
-                "score": 56.3,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 21.88,
-                "ma60": 21.92
-              },
-              {
-                "code": "4205.TWO",
-                "name": "中華食",
-                "industry": "食品工業",
-                "baseIndustry": "食品工業",
-                "close": 64.0,
-                "date": "2026-12-16",
-                "return5": -0.31,
-                "return20": -0.31,
-                "return60": -7.25,
-                "relativeStrength20": 7.97,
-                "volumeRatio": 0.52,
-                "score": 50.4,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 63.83,
-                "ma60": 65.9
-              },
-              {
-                "code": "2901.TW",
-                "name": "欣欣",
-                "industry": "貿易百貨業",
-                "baseIndustry": "貿易百貨業",
-                "close": 23.65,
-                "date": "2026-12-16",
-                "return5": -3.27,
-                "return20": -3.86,
-                "return60": 3.05,
-                "relativeStrength20": 4.42,
-                "volumeRatio": 0.74,
-                "score": 46.8,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 24.14,
-                "ma60": 24.38
-              },
-              {
-                "code": "2910.TW",
-                "name": "統領",
-                "industry": "貿易百貨業",
-                "baseIndustry": "貿易百貨業",
-                "close": 22.5,
-                "date": "2026-12-16",
-                "return5": -4.05,
-                "return20": -5.86,
-                "return60": -3.85,
-                "relativeStrength20": 2.42,
-                "volumeRatio": 1.01,
-                "score": 45.7,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 23.34,
-                "ma60": 23.36
-              },
-              {
-                "code": "2903.TW",
-                "name": "遠百",
-                "industry": "貿易百貨業",
-                "baseIndustry": "貿易百貨業",
-                "close": 19.05,
-                "date": "2026-12-16",
-                "return5": -3.54,
-                "return20": -8.41,
-                "return60": -13.61,
-                "relativeStrength20": -0.13,
-                "volumeRatio": 1.33,
-                "score": 45.1,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 19.8,
-                "ma60": 21.16
-              },
-              {
-                "code": "2601.TW",
-                "name": "益航",
-                "industry": "貿易百貨業",
-                "baseIndustry": "貿易百貨業",
-                "close": 4.68,
-                "date": "2026-12-16",
-                "return5": -3.31,
-                "return20": -6.96,
-                "return60": -37.82,
-                "relativeStrength20": 1.32,
-                "volumeRatio": 1.02,
-                "score": 44.3,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 4.87,
-                "ma60": 5.61
-              }
-            ]
-          },
-          {
-            "symbol": "IGV",
-            "name": "美股軟體",
-            "rank": 4,
-            "industryScore": 65.0,
-            "status": "轉強觀察",
-            "return5": -4.11,
-            "return20": 1.39,
-            "return60": -9.07,
-            "relativeStrength20": 7.1,
-            "volumeRatio": 0.96,
-            "mappedIndustries": [
-              "資訊服務-資安雲端"
-            ],
-            "stocks": [
-              {
-                "code": "3029.TW",
-                "name": "零壹",
-                "industry": "資訊服務-資安雲端",
-                "baseIndustry": "資訊服務業",
-                "close": 150.5,
-                "date": "2026-12-16",
-                "return5": 3.79,
-                "return20": 24.38,
-                "return60": 29.74,
-                "relativeStrength20": 32.66,
-                "volumeRatio": 1.11,
-                "score": 87.2,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 132.25,
-                "ma60": 124.99
-              },
-              {
-                "code": "2480.TW",
-                "name": "敦陽科",
-                "industry": "資訊服務-資安雲端",
-                "baseIndustry": "資訊服務業",
-                "close": 184.5,
-                "date": "2026-12-16",
-                "return5": -1.34,
-                "return20": 1.37,
-                "return60": 14.24,
-                "relativeStrength20": 9.65,
-                "volumeRatio": 1.03,
-                "score": 86.1,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 183.85,
-                "ma60": 178.51
-              },
-              {
-                "code": "6590.TWO",
-                "name": "普鴻",
-                "industry": "資訊服務-資安雲端",
-                "baseIndustry": "資訊服務業",
-                "close": 178.0,
-                "date": "2026-12-16",
-                "return5": 26.69,
-                "return20": 143.17,
-                "return60": 171.76,
-                "relativeStrength20": 151.45,
-                "volumeRatio": 1.22,
-                "score": 78.2,
-                "signal": "過熱觀察",
-                "action": "過熱勿追",
-                "ma20": 114.22,
-                "ma60": 86.69
-              },
-              {
-                "code": "5203.TW",
-                "name": "訊連",
-                "industry": "資訊服務-資安雲端",
-                "baseIndustry": "資訊服務業",
-                "close": 65.3,
-                "date": "2026-12-16",
-                "return5": 15.37,
-                "return20": 26.06,
-                "return60": 12.2,
-                "relativeStrength20": 34.34,
-                "volumeRatio": 1.99,
-                "score": 54.5,
-                "signal": "過熱觀察",
-                "action": "過熱勿追",
-                "ma20": 55.84,
-                "ma60": 56.49
-              },
-              {
-                "code": "6214.TW",
-                "name": "精誠",
-                "industry": "資訊服務-資安雲端",
-                "baseIndustry": "資訊服務業",
-                "close": 183.0,
-                "date": "2026-12-16",
-                "return5": 2.23,
-                "return20": 3.1,
-                "return60": -5.18,
-                "relativeStrength20": 11.38,
-                "volumeRatio": 0.71,
-                "score": 53.9,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 177.95,
-                "ma60": 187.2
-              }
-            ]
-          },
-          {
-            "symbol": "XLI",
-            "name": "美股工業",
-            "rank": 5,
-            "industryScore": 61.0,
-            "status": "中性",
-            "return5": -5.64,
-            "return20": -3.44,
-            "return60": -6.57,
-            "relativeStrength20": 2.27,
-            "volumeRatio": 0.95,
-            "mappedIndustries": [
-              "航運-散裝航空",
-              "電機機械-工具機",
-              "電機機械-自動化設備"
-            ],
-            "stocks": [
-              {
-                "code": "4533.TWO",
-                "name": "協易機",
-                "industry": "電機機械-工具機",
-                "baseIndustry": "電機機械",
-                "close": 30.0,
-                "date": "2026-12-16",
-                "return5": -3.23,
-                "return20": 0,
-                "return60": 21.95,
-                "relativeStrength20": 8.28,
-                "volumeRatio": 1.36,
-                "score": 86.4,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 29.07,
-                "ma60": 28.12
-              },
-              {
-                "code": "4571.TW",
-                "name": "鈞興-KY",
-                "industry": "電機機械-自動化設備",
-                "baseIndustry": "電機機械",
-                "close": 171.5,
-                "date": "2026-12-16",
-                "return5": 2.08,
-                "return20": 12.09,
-                "return60": 14.72,
-                "relativeStrength20": 20.37,
-                "volumeRatio": 1.28,
-                "score": 57.8,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 160.88,
-                "ma60": 156.48
-              },
-              {
-                "code": "1597.TW",
-                "name": "直得",
-                "industry": "電機機械-工具機",
-                "baseIndustry": "電機機械",
-                "close": 105.5,
-                "date": "2026-12-16",
-                "return5": -5.38,
-                "return20": 1.44,
-                "return60": -23.55,
-                "relativeStrength20": 9.72,
-                "volumeRatio": 1.1,
-                "score": 56.0,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 104.43,
-                "ma60": 123.9
-              },
-              {
-                "code": "2049.TW",
-                "name": "上銀",
-                "industry": "電機機械-工具機",
-                "baseIndustry": "電機機械",
-                "close": 291.5,
-                "date": "2026-12-16",
-                "return5": -5.2,
-                "return20": 3.19,
-                "return60": -13.24,
-                "relativeStrength20": 11.47,
-                "volumeRatio": 1.02,
-                "score": 55.7,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 287.57,
-                "ma60": 307.05
-              },
-              {
-                "code": "1583.TW",
-                "name": "程泰",
-                "industry": "電機機械-工具機",
-                "baseIndustry": "電機機械",
-                "close": 44.05,
-                "date": "2026-12-16",
-                "return5": 1.73,
-                "return20": -5.57,
-                "return60": -4.86,
-                "relativeStrength20": 2.71,
-                "volumeRatio": 1.04,
-                "score": 46.7,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 43.83,
-                "ma60": 46.0
-              },
-              {
-                "code": "2610.TW",
-                "name": "華航",
-                "industry": "航運-散裝航空",
-                "baseIndustry": "航運業",
-                "close": 21.5,
-                "date": "2026-12-16",
-                "return5": 5.91,
-                "return20": -6.11,
-                "return60": 5.65,
-                "relativeStrength20": 2.17,
-                "volumeRatio": 1.11,
-                "score": 46.4,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 21.6,
-                "ma60": 21.16
-              },
-              {
-                "code": "2605.TW",
-                "name": "新興",
-                "industry": "航運-散裝航空",
-                "baseIndustry": "航運業",
-                "close": 29.7,
-                "date": "2026-12-16",
-                "return5": -4.19,
-                "return20": -8.47,
-                "return60": -20.05,
-                "relativeStrength20": -0.19,
-                "volumeRatio": 1.1,
-                "score": 42.0,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 30.67,
-                "ma60": 33.51
-              },
-              {
-                "code": "2606.TW",
-                "name": "裕民",
-                "industry": "航運-散裝航空",
-                "baseIndustry": "航運業",
-                "close": 64.7,
-                "date": "2026-12-16",
-                "return5": -4.29,
-                "return20": -7.57,
-                "return60": -15.97,
-                "relativeStrength20": 0.71,
-                "volumeRatio": 1.0,
-                "score": 41.9,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 67.42,
-                "ma60": 71.52
-              }
-            ]
-          },
-          {
-            "symbol": "XLV",
-            "name": "美股醫療",
-            "rank": 6,
-            "industryScore": 57.5,
-            "status": "中性",
-            "return5": -4.09,
-            "return20": -4.83,
-            "return60": 3.77,
-            "relativeStrength20": 0.88,
-            "volumeRatio": 0.82,
-            "mappedIndustries": [
-              "生技醫療-製藥",
-              "生技醫療-醫材通路"
-            ],
-            "stocks": [
-              {
-                "code": "4148.TW",
-                "name": "全宇生技-KY",
-                "industry": "生技醫療-製藥",
-                "baseIndustry": "生技醫療業",
-                "close": 33.05,
-                "date": "2026-12-16",
-                "return5": -2.07,
-                "return20": -3.22,
-                "return60": 1.69,
-                "relativeStrength20": 5.06,
-                "volumeRatio": 1.45,
-                "score": 51.6,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 33.58,
-                "ma60": 32.05
-              },
-              {
-                "code": "6550.TW",
-                "name": "北極星藥業-KY",
-                "industry": "生技醫療-製藥",
-                "baseIndustry": "生技醫療業",
-                "close": 15.8,
-                "date": "2026-12-16",
-                "return5": 30.58,
-                "return20": 22.96,
-                "return60": -17.26,
-                "relativeStrength20": 31.24,
-                "volumeRatio": 2.48,
-                "score": 51.5,
-                "signal": "過熱觀察",
-                "action": "過熱勿追",
-                "ma20": 12.5,
-                "ma60": 14.65
-              },
-              {
-                "code": "6785.TWO",
-                "name": "昱展新藥",
-                "industry": "生技醫療-製藥",
-                "baseIndustry": "生技醫療業",
-                "close": 76.9,
-                "date": "2026-12-16",
-                "return5": 1.72,
-                "return20": 6.81,
-                "return60": -26.06,
-                "relativeStrength20": 15.09,
-                "volumeRatio": 0.4,
-                "score": 49.8,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 70.75,
-                "ma60": 81.31
-              },
-              {
-                "code": "6446.TW",
-                "name": "藥華藥",
-                "industry": "生技醫療-製藥",
-                "baseIndustry": "生技醫療業",
-                "close": 1220.0,
-                "date": "2026-12-16",
-                "return5": -4.69,
-                "return20": -2.01,
-                "return60": 2.09,
-                "relativeStrength20": 6.27,
-                "volumeRatio": 0.89,
-                "score": 49.2,
-                "signal": "減碼警示",
-                "action": "減碼",
-                "ma20": 1216.25,
-                "ma60": 1216.0
-              },
-              {
-                "code": "4167.TWO",
-                "name": "松瑞藥",
-                "industry": "生技醫療-製藥",
-                "baseIndustry": "生技醫療業",
-                "close": 17.1,
-                "date": "2026-12-16",
-                "return5": -3.93,
-                "return20": -2.56,
-                "return60": -12.31,
-                "relativeStrength20": 5.72,
-                "volumeRatio": 0.95,
-                "score": 49.1,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 16.78,
-                "ma60": 18.91
-              },
-              {
-                "code": "6612.TWO",
-                "name": "奈米醫材",
-                "industry": "生技醫療-醫材通路",
-                "baseIndustry": "生技醫療業",
-                "close": 59.0,
-                "date": "2026-12-16",
-                "return5": -1.99,
-                "return20": -2.48,
-                "return60": -16.9,
-                "relativeStrength20": 5.8,
-                "volumeRatio": 0.91,
-                "score": 48.3,
-                "signal": "出場警示",
-                "action": "出場",
-                "ma20": 59.59,
-                "ma60": 66.11
-              },
-              {
-                "code": "4183.TWO",
-                "name": "福永生技",
-                "industry": "生技醫療-製藥",
-                "baseIndustry": "生技醫療業",
-                "close": 14.4,
-                "date": "2026-12-16",
-                "return5": 1.41,
-                "return20": -0.69,
-                "return60": 10.34,
-                "relativeStrength20": 7.59,
-                "volumeRatio": 0.25,
-                "score": 45.6,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 14.21,
-                "ma60": 14.26
-              },
-              {
-                "code": "6472.TW",
-                "name": "保瑞",
-                "industry": "生技醫療-醫材通路",
-                "baseIndustry": "生技醫療業",
-                "close": 315.0,
-                "date": "2026-12-16",
-                "return5": 4.3,
-                "return20": -8.56,
-                "return60": -25.88,
-                "relativeStrength20": -0.28,
-                "volumeRatio": 1.35,
-                "score": 44.9,
-                "signal": "趨勢觀察",
-                "action": "觀察",
-                "ma20": 289.4,
-                "ma60": 366.68
-              }
-            ]
-          }
-        ],
+        "usIndustries": [],
+        "usTaiwanMatches": [],
         "candidates": {
           "breakout": [],
-          "pullback": [
-            {
-              "code": "3570.TWO",
-              "name": "大塚",
-              "industry": "資訊服務業",
-              "baseIndustry": "資訊服務業",
-              "close": 179.0,
-              "price": 179.0,
-              "date": "2026-12-16",
-              "return5": 3.77,
-              "return20": 1.42,
-              "return60": 5.6,
-              "relativeStrength20": 9.7,
-              "volumeRatio": 0.97,
-              "signal": "回檔轉強",
-              "bucket": "pullback",
-              "score": 89.8,
-              "action": "可觀察",
-              "ma5": 177.2,
-              "ma10": 176.35,
-              "ma20": 169.82,
-              "ma60": 168.88,
-              "ma120": 166.92,
-              "stopPrices": {
-                "MA20": 169.82,
-                "最近回檔低點": 153.0,
-                "固定 7%": 166.47
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 195095.0,
-                "rawPositionValue": 195095.0,
-                "shares": 1089,
-                "lots": 1,
-                "oddLot": 89,
-                "stopPrice": 169.82,
-                "maxLoss": 9992.0,
-                "riskRewardTo8Pct": 1.56,
-                "firstTakeProfit": 193.32,
-                "secondTakeProfit": 205.85,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            }
-          ],
-          "overheated": [
-            {
-              "code": "6590.TWO",
-              "name": "普鴻",
-              "industry": "資訊服務-資安雲端",
-              "baseIndustry": "資訊服務業",
-              "close": 178.0,
-              "price": 178.0,
-              "date": "2026-12-16",
-              "return5": 26.69,
-              "return20": 143.17,
-              "return60": 171.76,
-              "relativeStrength20": 151.45,
-              "volumeRatio": 1.22,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 85.1,
-              "action": "過熱勿追",
-              "ma5": 171.1,
-              "ma10": 144.32,
-              "ma20": 114.22,
-              "ma60": 86.69,
-              "ma120": 72.32,
-              "stopPrices": {
-                "MA20": 114.22,
-                "最近回檔低點": 69.4,
-                "固定 7%": 165.54
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 27908.0,
-                "rawPositionValue": 27908.0,
-                "shares": 156,
-                "lots": 0,
-                "oddLot": 156,
-                "stopPrice": 114.22,
-                "maxLoss": 9950.0,
-                "riskRewardTo8Pct": 0.22,
-                "firstTakeProfit": 192.24,
-                "secondTakeProfit": 204.7,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "6690.TWO",
-              "name": "安碁資訊",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 315.5,
-              "price": 315.5,
-              "date": "2026-12-16",
-              "return5": 1.12,
-              "return20": 65.62,
-              "return60": 77.25,
-              "relativeStrength20": 73.9,
-              "volumeRatio": 1.09,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 80.6,
-              "action": "過熱勿追",
-              "ma5": 322.2,
-              "ma10": 305.6,
-              "ma20": 252.97,
-              "ma60": 208.36,
-              "ma120": 186.6,
-              "stopPrices": {
-                "MA20": 252.97,
-                "最近回檔低點": 168.5,
-                "固定 7%": 293.42
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 50460.0,
-                "rawPositionValue": 50460.0,
-                "shares": 159,
-                "lots": 0,
-                "oddLot": 159,
-                "stopPrice": 252.97,
-                "maxLoss": 9941.0,
-                "riskRewardTo8Pct": 0.4,
-                "firstTakeProfit": 340.74,
-                "secondTakeProfit": 362.82,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "2345.TW",
-              "name": "智邦",
-              "industry": "通信網路-網通設備",
-              "baseIndustry": "通信網路業",
-              "close": 1700.0,
-              "price": 1700.0,
-              "date": "2026-12-16",
-              "return5": 2.41,
-              "return20": 19.72,
-              "return60": -5.56,
-              "relativeStrength20": 28.0,
-              "volumeRatio": 1.04,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 62.9,
-              "action": "過熱勿追",
-              "ma5": 1632.0,
-              "ma10": 1606.34,
-              "ma20": 1547.83,
-              "ma60": 1689.94,
-              "ma120": 1947.43,
-              "stopPrices": {
-                "MA20": 1547.83,
-                "最近回檔低點": 1200.0,
-                "固定 7%": 1581.0
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 111719.0,
-                "rawPositionValue": 111719.0,
-                "shares": 65,
-                "lots": 0,
-                "oddLot": 65,
-                "stopPrice": 1547.83,
-                "maxLoss": 9891.0,
-                "riskRewardTo8Pct": 0.89,
-                "firstTakeProfit": 1836.0,
-                "secondTakeProfit": 1955.0,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "5203.TW",
-              "name": "訊連",
-              "industry": "資訊服務-資安雲端",
-              "baseIndustry": "資訊服務業",
-              "close": 65.3,
-              "price": 65.3,
-              "date": "2026-12-16",
-              "return5": 15.37,
-              "return20": 26.06,
-              "return60": 12.2,
-              "relativeStrength20": 34.34,
-              "volumeRatio": 1.99,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 61.5,
-              "action": "過熱勿追",
-              "ma5": 62.8,
-              "ma10": 60.46,
-              "ma20": 55.84,
-              "ma60": 56.49,
-              "ma120": 59.79,
-              "stopPrices": {
-                "MA20": 55.84,
-                "最近回檔低點": 46.7,
-                "固定 7%": 60.73
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 69027.0,
-                "rawPositionValue": 69027.0,
-                "shares": 1057,
-                "lots": 1,
-                "oddLot": 57,
-                "stopPrice": 55.84,
-                "maxLoss": 9999.0,
-                "riskRewardTo8Pct": 0.55,
-                "firstTakeProfit": 70.52,
-                "secondTakeProfit": 75.1,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "5274.TWO",
-              "name": "信驊",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 11660.0,
-              "price": 11660.0,
-              "date": "2026-12-16",
-              "return5": 1.97,
-              "return20": 20.21,
-              "return60": -36.2,
-              "relativeStrength20": 28.49,
-              "volumeRatio": 0.85,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 58.8,
-              "action": "過熱勿追",
-              "ma5": 11185.0,
-              "ma10": 11319.0,
-              "ma20": 10396.0,
-              "ma60": 14139.67,
-              "ma120": 14968.9,
-              "stopPrices": {
-                "MA20": 10396.0,
-                "最近回檔低點": 7295.0,
-                "固定 7%": 10843.8
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 92247.0,
-                "rawPositionValue": 92247.0,
-                "shares": 7,
-                "lots": 0,
-                "oddLot": 7,
-                "stopPrice": 10396.0,
-                "maxLoss": 8848.0,
-                "riskRewardTo8Pct": 0.74,
-                "firstTakeProfit": 12592.8,
-                "secondTakeProfit": 13409.0,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "6550.TW",
-              "name": "北極星藥業-KY",
-              "industry": "生技醫療-製藥",
-              "baseIndustry": "生技醫療業",
-              "close": 15.8,
-              "price": 15.8,
-              "date": "2026-12-16",
-              "return5": 30.58,
-              "return20": 22.96,
-              "return60": -17.26,
-              "relativeStrength20": 31.24,
-              "volumeRatio": 2.48,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 57.7,
-              "action": "過熱勿追",
-              "ma5": 15.17,
-              "ma10": 13.64,
-              "ma20": 12.5,
-              "ma60": 14.65,
-              "ma120": 18.42,
-              "stopPrices": {
-                "MA20": 12.5,
-                "最近回檔低點": 10.35,
-                "固定 7%": 14.69
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 47806.0,
-                "rawPositionValue": 47806.0,
-                "shares": 3025,
-                "lots": 3,
-                "oddLot": 25,
-                "stopPrice": 12.5,
-                "maxLoss": 9998.0,
-                "riskRewardTo8Pct": 0.38,
-                "firstTakeProfit": 17.06,
-                "secondTakeProfit": 18.17,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "1799.TWO",
-              "name": "易威",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 30.7,
-              "price": 30.7,
-              "date": "2026-12-16",
-              "return5": 15.63,
-              "return20": 22.8,
-              "return60": 7.72,
-              "relativeStrength20": 31.08,
-              "volumeRatio": 2.75,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 57.2,
-              "action": "過熱勿追",
-              "ma5": 31.19,
-              "ma10": 28.01,
-              "ma20": 24.81,
-              "ma60": 26.42,
-              "ma120": 28.95,
-              "stopPrices": {
-                "MA20": 24.81,
-                "最近回檔低點": 20.5,
-                "固定 7%": 28.55
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 52100.0,
-                "rawPositionValue": 52100.0,
-                "shares": 1697,
-                "lots": 1,
-                "oddLot": 697,
-                "stopPrice": 24.81,
-                "maxLoss": 10000.0,
-                "riskRewardTo8Pct": 0.42,
-                "firstTakeProfit": 33.16,
-                "secondTakeProfit": 35.31,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "3443.TW",
-              "name": "創意",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 6605.0,
-              "price": 6605.0,
-              "date": "2026-12-16",
-              "return5": -1.34,
-              "return20": -0.9,
-              "return60": 1.62,
-              "relativeStrength20": 7.38,
-              "volumeRatio": 1.04,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 57.2,
-              "action": "過熱勿追",
-              "ma5": 6216.0,
-              "ma10": 6397.5,
-              "ma20": 5990.0,
-              "ma60": 7134.08,
-              "ma120": 6069.5,
-              "stopPrices": {
-                "MA20": 5990.0,
-                "最近回檔低點": 4855.0,
-                "固定 7%": 6142.65
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 107398.0,
-                "rawPositionValue": 107398.0,
-                "shares": 16,
-                "lots": 0,
-                "oddLot": 16,
-                "stopPrice": 5990.0,
-                "maxLoss": 9840.0,
-                "riskRewardTo8Pct": 0.86,
-                "firstTakeProfit": 7133.4,
-                "secondTakeProfit": 7595.75,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "3147.TWO",
-              "name": "大綜",
-              "industry": "資訊服務業",
-              "baseIndustry": "資訊服務業",
-              "close": 328.0,
-              "price": 328.0,
-              "date": "2026-12-16",
-              "return5": 14.89,
-              "return20": 15.9,
-              "return60": 41.08,
-              "relativeStrength20": 24.18,
-              "volumeRatio": 1.61,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 56.9,
-              "action": "過熱勿追",
-              "ma5": 308.3,
-              "ma10": 301.5,
-              "ma20": 279.88,
-              "ma60": 286.84,
-              "ma120": 259.37,
-              "stopPrices": {
-                "MA20": 279.88,
-                "最近回檔低點": 213.0,
-                "固定 7%": 305.04
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 68156.0,
-                "rawPositionValue": 68156.0,
-                "shares": 207,
-                "lots": 0,
-                "oddLot": 207,
-                "stopPrice": 279.88,
-                "maxLoss": 9962.0,
-                "riskRewardTo8Pct": 0.55,
-                "firstTakeProfit": 354.24,
-                "secondTakeProfit": 377.2,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "3035.TW",
-              "name": "智原",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 185.0,
-              "price": 185.0,
-              "date": "2026-12-16",
-              "return5": 5.41,
-              "return20": -0.54,
-              "return60": 3.35,
-              "relativeStrength20": 7.74,
-              "volumeRatio": 0.92,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 56.6,
-              "action": "過熱勿追",
-              "ma5": 176.3,
-              "ma10": 178.3,
-              "ma20": 174.38,
-              "ma60": 189.39,
-              "ma120": 187.47,
-              "stopPrices": {
-                "MA20": 174.38,
-                "最近回檔低點": 147.5,
-                "固定 7%": 172.05
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 174118.0,
-                "rawPositionValue": 174118.0,
-                "shares": 941,
-                "lots": 0,
-                "oddLot": 941,
-                "stopPrice": 174.38,
-                "maxLoss": 9998.0,
-                "riskRewardTo8Pct": 1.39,
-                "firstTakeProfit": 199.8,
-                "secondTakeProfit": 212.75,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "1591.TWO",
-              "name": "駿吉-KY",
-              "industry": "電機機械",
-              "baseIndustry": "電機機械",
-              "close": 47.05,
-              "price": 47.05,
-              "date": "2026-12-16",
-              "return5": 18.36,
-              "return20": 54.26,
-              "return60": 19.42,
-              "relativeStrength20": 62.54,
-              "volumeRatio": 2.22,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 56.0,
-              "action": "過熱勿追",
-              "ma5": 44.59,
-              "ma10": 40.1,
-              "ma20": 34.02,
-              "ma60": 35.81,
-              "ma120": 35.59,
-              "stopPrices": {
-                "MA20": 34.02,
-                "最近回檔低點": 24.0,
-                "固定 7%": 43.76
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 36123.0,
-                "rawPositionValue": 36123.0,
-                "shares": 767,
-                "lots": 0,
-                "oddLot": 767,
-                "stopPrice": 34.02,
-                "maxLoss": 9990.0,
-                "riskRewardTo8Pct": 0.29,
-                "firstTakeProfit": 50.81,
-                "secondTakeProfit": 54.11,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "5011.TWO",
-              "name": "久陽",
-              "industry": "鋼鐵工業",
-              "baseIndustry": "鋼鐵工業",
-              "close": 19.1,
-              "price": 19.1,
-              "date": "2026-12-16",
-              "return5": 15.06,
-              "return20": 15.76,
-              "return60": 5.82,
-              "relativeStrength20": 24.04,
-              "volumeRatio": 1.58,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 55.3,
-              "action": "過熱勿追",
-              "ma5": 18.06,
-              "ma10": 17.02,
-              "ma20": 15.65,
-              "ma60": 18.18,
-              "ma120": 18.96,
-              "stopPrices": {
-                "MA20": 15.65,
-                "最近回檔低點": 13.0,
-                "固定 7%": 17.76
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 55322.0,
-                "rawPositionValue": 55322.0,
-                "shares": 2896,
-                "lots": 2,
-                "oddLot": 896,
-                "stopPrice": 15.65,
-                "maxLoss": 9998.0,
-                "riskRewardTo8Pct": 0.44,
-                "firstTakeProfit": 20.63,
-                "secondTakeProfit": 21.97,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "6285.TW",
-              "name": "啟碁",
-              "industry": "通信網路-網通設備",
-              "baseIndustry": "通信網路業",
-              "close": 232.5,
-              "price": 232.5,
-              "date": "2026-12-16",
-              "return5": 17.72,
-              "return20": 15.1,
-              "return60": 2.65,
-              "relativeStrength20": 23.38,
-              "volumeRatio": 0.97,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 54.6,
-              "action": "過熱勿追",
-              "ma5": 211.5,
-              "ma10": 208.25,
-              "ma20": 201.22,
-              "ma60": 216.62,
-              "ma120": 229.37,
-              "stopPrices": {
-                "MA20": 201.22,
-                "最近回檔低點": 160.0,
-                "固定 7%": 216.23
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 74341.0,
-                "rawPositionValue": 74341.0,
-                "shares": 319,
-                "lots": 0,
-                "oddLot": 319,
-                "stopPrice": 201.22,
-                "maxLoss": 9977.0,
-                "riskRewardTo8Pct": 0.59,
-                "firstTakeProfit": 251.1,
-                "secondTakeProfit": 267.38,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "2221.TWO",
-              "name": "大甲",
-              "industry": "其他業",
-              "baseIndustry": "其他業",
-              "close": 136.5,
-              "price": 136.5,
-              "date": "2026-12-16",
-              "return5": 18.18,
-              "return20": -5.54,
-              "return60": 17.67,
-              "relativeStrength20": 2.74,
-              "volumeRatio": 2.12,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 54.1,
-              "action": "過熱勿追",
-              "ma5": 130.0,
-              "ma10": 125.35,
-              "ma20": 124.12,
-              "ma60": 142.73,
-              "ma120": 101.82,
-              "stopPrices": {
-                "MA20": 124.12,
-                "最近回檔低點": 109.5,
-                "固定 7%": 126.95
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 110303.0,
-                "rawPositionValue": 110303.0,
-                "shares": 808,
-                "lots": 0,
-                "oddLot": 808,
-                "stopPrice": 124.12,
-                "maxLoss": 9999.0,
-                "riskRewardTo8Pct": 0.88,
-                "firstTakeProfit": 147.42,
-                "secondTakeProfit": 156.97,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "3529.TWO",
-              "name": "力旺",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 3520.0,
-              "price": 3520.0,
-              "date": "2026-12-16",
-              "return5": 13.0,
-              "return20": 58.92,
-              "return60": 29.89,
-              "relativeStrength20": 67.2,
-              "volumeRatio": 0.79,
-              "signal": "過熱觀察",
-              "bucket": "overheated",
-              "score": 48.3,
-              "action": "過熱勿追",
-              "ma5": 3290.0,
-              "ma10": 3032.0,
-              "ma20": 2509.25,
-              "ma60": 2599.83,
-              "ma120": 2582.04,
-              "stopPrices": {
-                "MA20": 2509.25,
-                "最近回檔低點": 1705.0,
-                "固定 7%": 3273.6
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 34826.0,
-                "rawPositionValue": 34826.0,
-                "shares": 9,
-                "lots": 0,
-                "oddLot": 9,
-                "stopPrice": 2509.25,
-                "maxLoss": 9097.0,
-                "riskRewardTo8Pct": 0.28,
-                "firstTakeProfit": 3801.6,
-                "secondTakeProfit": 4048.0,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            }
-          ],
+          "pullback": [],
+          "overheated": [],
           "exit": [
             {
-              "code": "2480.TW",
-              "name": "敦陽科",
-              "industry": "資訊服務-資安雲端",
-              "baseIndustry": "資訊服務業",
-              "close": 184.5,
-              "price": 184.5,
+              "code": "4401.TWO",
+              "name": "東隆興",
+              "industry": "紡織纖維",
+              "baseIndustry": "紡織纖維",
+              "close": 12.9,
+              "price": 12.9,
               "date": "2026-12-16",
-              "return5": -1.34,
-              "return20": 1.37,
-              "return60": 14.24,
-              "relativeStrength20": 9.65,
-              "volumeRatio": 1.03,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 93.1,
-              "action": "減碼",
-              "ma5": 187.0,
-              "ma10": 189.9,
-              "ma20": 183.85,
-              "ma60": 178.51,
-              "ma120": 168.02,
-              "stopPrices": {
-                "MA20": 183.85,
-                "最近回檔低點": 165.0,
-                "固定 7%": 171.59
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 2838462.0,
-                "shares": 1084,
-                "lots": 1,
-                "oddLot": 84,
-                "stopPrice": 183.85,
-                "maxLoss": 705.0,
-                "riskRewardTo8Pct": 22.71,
-                "firstTakeProfit": 199.26,
-                "secondTakeProfit": 212.17,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "3085.TWO",
-              "name": "新零售",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 14.9,
-              "price": 14.9,
-              "date": "2026-12-16",
-              "return5": -1.97,
-              "return20": 2.05,
-              "return60": -1.13,
-              "relativeStrength20": 10.34,
-              "volumeRatio": 2.05,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 66.4,
-              "action": "出場",
-              "ma5": 15.14,
-              "ma10": 15.17,
-              "ma20": 14.9,
-              "ma60": 15.12,
-              "ma120": 15.24,
-              "stopPrices": {
-                "MA20": 14.9,
-                "最近回檔低點": 13.6,
-                "固定 7%": 13.86
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2006.TW",
-              "name": "東和鋼鐵",
-              "industry": "鋼鐵-上游原料",
-              "baseIndustry": "鋼鐵工業",
-              "close": 85.9,
-              "price": 85.9,
-              "date": "2026-12-16",
-              "return5": 0.35,
-              "return20": 3.12,
-              "return60": 4.12,
-              "relativeStrength20": 11.4,
-              "volumeRatio": 1.06,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 58.2,
-              "action": "減碼",
-              "ma5": 87.38,
-              "ma10": 85.91,
-              "ma20": 83.9,
-              "ma60": 86.54,
-              "ma120": 81.87,
-              "stopPrices": {
-                "MA20": 83.9,
-                "最近回檔低點": 77.4,
-                "固定 7%": 79.89
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 429500.0,
-                "shares": 2328,
-                "lots": 2,
-                "oddLot": 328,
-                "stopPrice": 83.9,
-                "maxLoss": 4656.0,
-                "riskRewardTo8Pct": 3.44,
-                "firstTakeProfit": 92.77,
-                "secondTakeProfit": 98.79,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "4148.TW",
-              "name": "全宇生技-KY",
-              "industry": "生技醫療-製藥",
-              "baseIndustry": "生技醫療業",
-              "close": 33.05,
-              "price": 33.05,
-              "date": "2026-12-16",
-              "return5": -2.07,
-              "return20": -3.22,
-              "return60": 1.69,
-              "relativeStrength20": 5.06,
-              "volumeRatio": 1.45,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 57.9,
-              "action": "出場",
-              "ma5": 33.3,
-              "ma10": 33.66,
-              "ma20": 33.58,
-              "ma60": 32.05,
-              "ma120": 31.69,
-              "stopPrices": {
-                "MA20": 33.58,
-                "最近回檔低點": 31.95,
-                "固定 7%": 30.74
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "3118.TWO",
-              "name": "進階",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 29.0,
-              "price": 29.0,
-              "date": "2026-12-16",
-              "return5": -0.34,
-              "return20": -2.03,
-              "return60": -8.37,
-              "relativeStrength20": 6.25,
-              "volumeRatio": 1.2,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 57.1,
-              "action": "出場",
-              "ma5": 28.99,
-              "ma10": 29.27,
-              "ma20": 29.26,
-              "ma60": 30.29,
-              "ma120": 31.01,
-              "stopPrices": {
-                "MA20": 29.26,
-                "最近回檔低點": 28.25,
-                "固定 7%": 26.97
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2937.TWO",
-              "name": "集雅社",
-              "industry": "居家生活",
-              "baseIndustry": "居家生活",
-              "close": 42.8,
-              "price": 42.8,
-              "date": "2026-12-15",
-              "return5": -0.58,
-              "return20": -1.27,
-              "return60": -3.71,
-              "relativeStrength20": 7.01,
-              "volumeRatio": 1.4,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 56.9,
-              "action": "出場",
-              "ma5": 42.8,
-              "ma10": 42.99,
-              "ma20": 43.21,
-              "ma60": 44.07,
-              "ma120": 43.69,
-              "stopPrices": {
-                "MA20": 43.21,
-                "最近回檔低點": 42.0,
-                "固定 7%": 39.8
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1570.TWO",
-              "name": "力肯",
-              "industry": "電機機械",
-              "baseIndustry": "電機機械",
-              "close": 28.8,
-              "price": 28.8,
-              "date": "2026-12-16",
-              "return5": -3.84,
-              "return20": 2.86,
-              "return60": -11.66,
-              "relativeStrength20": 11.14,
-              "volumeRatio": 0.7,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 56.8,
-              "action": "減碼",
-              "ma5": 28.84,
-              "ma10": 29.16,
-              "ma20": 26.93,
-              "ma60": 30.22,
-              "ma120": 32.85,
-              "stopPrices": {
-                "MA20": 26.93,
-                "最近回檔低點": 21.65,
-                "固定 7%": 26.78
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 153805.0,
-                "rawPositionValue": 153805.0,
-                "shares": 5340,
-                "lots": 5,
-                "oddLot": 340,
-                "stopPrice": 26.93,
-                "maxLoss": 9999.0,
-                "riskRewardTo8Pct": 1.23,
-                "firstTakeProfit": 31.1,
-                "secondTakeProfit": 33.12,
-                "exceedsSingleLimit": false,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "6446.TW",
-              "name": "藥華藥",
-              "industry": "生技醫療-製藥",
-              "baseIndustry": "生技醫療業",
-              "close": 1220.0,
-              "price": 1220.0,
-              "date": "2026-12-16",
-              "return5": -4.69,
-              "return20": -2.01,
-              "return60": 2.09,
-              "relativeStrength20": 6.27,
-              "volumeRatio": 0.89,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 55.4,
-              "action": "減碼",
-              "ma5": 1250.0,
-              "ma10": 1262.5,
-              "ma20": 1216.25,
-              "ma60": 1216.0,
-              "ma120": 1251.68,
-              "stopPrices": {
-                "MA20": 1216.25,
-                "最近回檔低點": 1045.0,
-                "固定 7%": 1134.6
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 3253333.0,
-                "shares": 163,
-                "lots": 0,
-                "oddLot": 163,
-                "stopPrice": 1216.25,
-                "maxLoss": 611.0,
-                "riskRewardTo8Pct": 26.03,
-                "firstTakeProfit": 1317.6,
-                "secondTakeProfit": 1403.0,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "2640.TWO",
-              "name": "大車隊",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 137.5,
-              "price": 137.5,
-              "date": "2026-12-16",
-              "return5": -2.48,
-              "return20": -0.36,
-              "return60": -20.06,
-              "relativeStrength20": 7.92,
-              "volumeRatio": 0.76,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 54.7,
-              "action": "出場",
-              "ma5": 138.7,
-              "ma10": 139.5,
-              "ma20": 138.82,
-              "ma60": 144.38,
-              "ma120": 148.81,
-              "stopPrices": {
-                "MA20": 138.82,
-                "最近回檔低點": 127.0,
-                "固定 7%": 127.88
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1784.TWO",
-              "name": "訊聯",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 44.4,
-              "price": 44.4,
-              "date": "2026-12-16",
-              "return5": -1.55,
-              "return20": -0.34,
-              "return60": -24.87,
-              "relativeStrength20": 7.94,
+              "return5": -0.77,
+              "return20": 4.03,
+              "return60": -7.53,
+              "relativeStrength20": 4.03,
               "volumeRatio": 0.58,
               "signal": "減碼警示",
               "bucket": "exit",
-              "score": 54.5,
+              "score": 52.4,
               "action": "減碼",
-              "ma5": 44.58,
-              "ma10": 44.78,
-              "ma20": 43.66,
-              "ma60": 50.46,
-              "ma120": 56.17,
-              "stopPrices": {
-                "MA20": 43.66,
-                "最近回檔低點": 39.8,
-                "固定 7%": 41.29
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 599999.0,
-                "shares": 4504,
-                "lots": 4,
-                "oddLot": 504,
-                "stopPrice": 43.66,
-                "maxLoss": 3333.0,
-                "riskRewardTo8Pct": 4.8,
-                "firstTakeProfit": 47.95,
-                "secondTakeProfit": 51.06,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "1788.TWO",
-              "name": "杏昌",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 123.5,
-              "price": 123.5,
-              "date": "2026-12-16",
-              "return5": 0,
-              "return20": -1.59,
-              "return60": -3.52,
-              "relativeStrength20": 6.69,
-              "volumeRatio": 0.75,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 54.3,
-              "action": "出場",
-              "ma5": 123.4,
-              "ma10": 123.6,
-              "ma20": 123.78,
-              "ma60": 125.92,
-              "ma120": 127.76,
-              "stopPrices": {
-                "MA20": 123.78,
-                "最近回檔低點": 121.5,
-                "固定 7%": 114.86
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1580.TWO",
-              "name": "新麥",
-              "industry": "電機機械",
-              "baseIndustry": "電機機械",
-              "close": 93.4,
-              "price": 93.4,
-              "date": "2026-12-16",
-              "return5": 0.21,
-              "return20": -0.43,
-              "return60": -3.41,
-              "relativeStrength20": 7.85,
-              "volumeRatio": 0.76,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 54.3,
-              "action": "出場",
-              "ma5": 93.52,
-              "ma10": 93.9,
-              "ma20": 93.9,
-              "ma60": 95.19,
-              "ma120": 103.08,
-              "stopPrices": {
-                "MA20": 93.9,
-                "最近回檔低點": 91.4,
-                "固定 7%": 86.86
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1521.TW",
-              "name": "大億",
-              "industry": "汽車工業",
-              "baseIndustry": "汽車工業",
-              "close": 23.7,
-              "price": 23.7,
-              "date": "2026-12-16",
-              "return5": -2.07,
-              "return20": -1.04,
-              "return60": -5.77,
-              "relativeStrength20": 7.24,
-              "volumeRatio": 1.0,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 54.0,
-              "action": "出場",
-              "ma5": 23.81,
-              "ma10": 23.97,
-              "ma20": 24.1,
-              "ma60": 24.81,
-              "ma120": 25.15,
-              "stopPrices": {
-                "MA20": 24.1,
-                "最近回檔低點": 22.95,
-                "固定 7%": 22.04
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2643.TWO",
-              "name": "捷迅",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 66.6,
-              "price": 66.6,
-              "date": "2026-12-16",
-              "return5": -0.75,
-              "return20": 0.15,
-              "return60": 6.39,
-              "relativeStrength20": 8.43,
-              "volumeRatio": 0.82,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 53.5,
-              "action": "出場",
-              "ma5": 66.68,
-              "ma10": 67.06,
-              "ma20": 66.81,
-              "ma60": 64.65,
-              "ma120": 63.18,
-              "stopPrices": {
-                "MA20": 66.81,
-                "最近回檔低點": 63.0,
-                "固定 7%": 61.94
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "3171.TWO",
-              "name": "炎洲流通",
-              "industry": "居家生活",
-              "baseIndustry": "居家生活",
-              "close": 52.1,
-              "price": 52.1,
-              "date": "2026-12-16",
-              "return5": -2.62,
-              "return20": -0.19,
-              "return60": -12.14,
-              "relativeStrength20": 8.09,
-              "volumeRatio": 0.82,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 52.8,
-              "action": "出場",
-              "ma5": 52.5,
-              "ma10": 52.92,
-              "ma20": 53.16,
-              "ma60": 55.87,
-              "ma120": 60.12,
-              "stopPrices": {
-                "MA20": 53.16,
-                "最近回檔低點": 50.0,
-                "固定 7%": 48.45
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1777.TWO",
-              "name": "生泰",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 72.1,
-              "price": 72.1,
-              "date": "2026-12-16",
-              "return5": 0.28,
-              "return20": -2.3,
-              "return60": -2.44,
-              "relativeStrength20": 5.98,
-              "volumeRatio": 0.58,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 52.0,
-              "action": "出場",
-              "ma5": 71.74,
-              "ma10": 71.9,
-              "ma20": 72.11,
-              "ma60": 74.32,
-              "ma120": 73.95,
-              "stopPrices": {
-                "MA20": 72.11,
-                "最近回檔低點": 70.0,
-                "固定 7%": 67.05
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5009.TWO",
-              "name": "榮剛",
-              "industry": "鋼鐵工業",
-              "baseIndustry": "鋼鐵工業",
-              "close": 27.95,
-              "price": 27.95,
-              "date": "2026-12-16",
-              "return5": 0.54,
-              "return20": -3.62,
-              "return60": -14.13,
-              "relativeStrength20": 4.66,
-              "volumeRatio": 0.86,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 52.0,
-              "action": "出場",
-              "ma5": 28.19,
-              "ma10": 28.1,
-              "ma20": 28.32,
-              "ma60": 30.9,
-              "ma120": 32.05,
-              "stopPrices": {
-                "MA20": 28.32,
-                "最近回檔低點": 26.55,
-                "固定 7%": 25.99
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5348.TWO",
-              "name": "正能量智能",
-              "industry": "運動休閒",
-              "baseIndustry": "運動休閒",
-              "close": 16.4,
-              "price": 16.4,
-              "date": "2026-12-16",
-              "return5": -1.5,
-              "return20": -5.48,
-              "return60": 2.82,
-              "relativeStrength20": 2.81,
-              "volumeRatio": 1.46,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 51.8,
-              "action": "減碼",
-              "ma5": 16.53,
-              "ma10": 16.46,
-              "ma20": 16.28,
-              "ma60": 16.65,
-              "ma120": 16.61,
-              "stopPrices": {
-                "MA20": 16.28,
-                "最近回檔低點": 14.1,
-                "固定 7%": 15.25
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 1426091.0,
-                "shares": 12195,
-                "lots": 12,
-                "oddLot": 195,
-                "stopPrice": 16.28,
-                "maxLoss": 1402.0,
-                "riskRewardTo8Pct": 11.41,
-                "firstTakeProfit": 17.71,
-                "secondTakeProfit": 18.86,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "5609.TWO",
-              "name": "中菲行",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 76.3,
-              "price": 76.3,
-              "date": "2026-12-16",
-              "return5": -1.42,
-              "return20": -1.42,
-              "return60": -2.8,
-              "relativeStrength20": 6.86,
-              "volumeRatio": 0.78,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 51.3,
-              "action": "出場",
-              "ma5": 76.62,
-              "ma10": 76.79,
-              "ma20": 76.48,
-              "ma60": 77.81,
-              "ma120": 78.06,
-              "stopPrices": {
-                "MA20": 76.48,
-                "最近回檔低點": 74.0,
-                "固定 7%": 70.96
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2013.TW",
-              "name": "中鋼構",
-              "industry": "鋼鐵-上游原料",
-              "baseIndustry": "鋼鐵工業",
-              "close": 39.0,
-              "price": 39.0,
-              "date": "2026-12-16",
-              "return5": 0,
-              "return20": -3.35,
-              "return60": -5.68,
-              "relativeStrength20": 4.93,
-              "volumeRatio": 0.97,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 51.1,
-              "action": "出場",
-              "ma5": 38.75,
-              "ma10": 38.96,
-              "ma20": 39.03,
-              "ma60": 40.49,
-              "ma120": 41.01,
-              "stopPrices": {
-                "MA20": 39.03,
-                "最近回檔低點": 37.45,
-                "固定 7%": 36.27
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2208.TW",
-              "name": "台船",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 15.6,
-              "price": 15.6,
-              "date": "2026-12-16",
-              "return5": 0.65,
-              "return20": -3.41,
-              "return60": -17.89,
-              "relativeStrength20": 4.88,
-              "volumeRatio": 1.04,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 50.9,
-              "action": "出場",
-              "ma5": 15.62,
-              "ma10": 15.57,
-              "ma20": 15.65,
-              "ma60": 17.19,
-              "ma120": 18.25,
-              "stopPrices": {
-                "MA20": 15.65,
-                "最近回檔低點": 14.95,
-                "固定 7%": 14.51
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2419.TW",
-              "name": "仲琦",
-              "industry": "通信網路-網通設備",
-              "baseIndustry": "通信網路業",
-              "close": 22.5,
-              "price": 22.5,
-              "date": "2026-12-16",
-              "return5": 0.45,
-              "return20": -6.25,
-              "return60": -19.35,
-              "relativeStrength20": 2.03,
-              "volumeRatio": 0.79,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 50.5,
-              "action": "出場",
-              "ma5": 22.3,
-              "ma10": 22.62,
-              "ma20": 22.66,
-              "ma60": 25.48,
-              "ma120": 25.72,
-              "stopPrices": {
-                "MA20": 22.66,
-                "最近回檔低點": 19.9,
-                "固定 7%": 20.93
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2724.TWO",
-              "name": "藝舍-KY",
-              "industry": "其他業",
-              "baseIndustry": "其他業",
-              "close": 10.7,
-              "price": 10.7,
-              "date": "2026-12-15",
-              "return5": -0.47,
-              "return20": 1.42,
-              "return60": 1.42,
-              "relativeStrength20": 9.7,
-              "volumeRatio": 0.34,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 50.4,
-              "action": "出場",
-              "ma5": 10.53,
-              "ma10": 10.65,
-              "ma20": 10.76,
-              "ma60": 11.64,
-              "ma120": 11.36,
-              "stopPrices": {
-                "MA20": 10.76,
-                "最近回檔低點": 9.87,
-                "固定 7%": 9.95
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4205.TWO",
-              "name": "中華食",
-              "industry": "食品工業",
-              "baseIndustry": "食品工業",
-              "close": 64.0,
-              "price": 64.0,
-              "date": "2026-12-16",
-              "return5": -0.31,
-              "return20": -0.31,
-              "return60": -7.25,
-              "relativeStrength20": 7.97,
-              "volumeRatio": 0.52,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 50.2,
-              "action": "減碼",
-              "ma5": 64.14,
-              "ma10": 64.11,
-              "ma20": 63.83,
-              "ma60": 65.9,
-              "ma120": 68.21,
-              "stopPrices": {
-                "MA20": 63.83,
-                "最近回檔低點": 62.0,
-                "固定 7%": 59.52
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 3764696.0,
-                "shares": 3125,
-                "lots": 3,
-                "oddLot": 125,
-                "stopPrice": 63.83,
-                "maxLoss": 531.0,
-                "riskRewardTo8Pct": 30.12,
-                "firstTakeProfit": 69.12,
-                "secondTakeProfit": 73.6,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "2073.TWO",
-              "name": "雄順",
-              "industry": "鋼鐵工業",
-              "baseIndustry": "鋼鐵工業",
-              "close": 25.2,
-              "price": 25.2,
-              "date": "2026-12-16",
-              "return5": -0.98,
-              "return20": -2.33,
-              "return60": -3.08,
-              "relativeStrength20": 5.96,
-              "volumeRatio": 0.48,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 50.2,
-              "action": "出場",
-              "ma5": 26.48,
-              "ma10": 25.97,
-              "ma20": 25.64,
-              "ma60": 25.71,
-              "ma120": 26.17,
-              "stopPrices": {
-                "MA20": 25.64,
-                "最近回檔低點": 24.5,
-                "固定 7%": 23.44
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5601.TWO",
-              "name": "台聯櫃",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 33.0,
-              "price": 33.0,
-              "date": "2026-12-16",
-              "return5": -4.35,
-              "return20": 1.38,
-              "return60": 7.67,
-              "relativeStrength20": 9.66,
-              "volumeRatio": 0.28,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 50.2,
-              "action": "出場",
-              "ma5": 32.42,
-              "ma10": 33.46,
-              "ma20": 33.35,
-              "ma60": 31.94,
-              "ma120": 31.28,
-              "stopPrices": {
-                "MA20": 33.35,
-                "最近回檔低點": 30.3,
-                "固定 7%": 30.69
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2607.TW",
-              "name": "榮運",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 54.3,
-              "price": 54.3,
-              "date": "2026-12-16",
-              "return5": -2.34,
-              "return20": -6.06,
-              "return60": 1.69,
-              "relativeStrength20": 2.23,
-              "volumeRatio": 1.39,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 50.2,
-              "action": "出場",
-              "ma5": 54.4,
-              "ma10": 55.11,
-              "ma20": 54.78,
-              "ma60": 55.77,
-              "ma120": 52.65,
-              "stopPrices": {
-                "MA20": 54.78,
-                "最近回檔低點": 49.9,
-                "固定 7%": 50.5
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1525.TW",
-              "name": "江申",
-              "industry": "汽車工業",
-              "baseIndustry": "汽車工業",
-              "close": 60.8,
-              "price": 60.8,
-              "date": "2026-12-16",
-              "return5": -1.94,
-              "return20": -3.18,
-              "return60": -6.46,
-              "relativeStrength20": 5.1,
-              "volumeRatio": 0.74,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 49.2,
-              "action": "出場",
-              "ma5": 61.08,
-              "ma10": 61.42,
-              "ma20": 61.77,
-              "ma60": 62.65,
-              "ma120": 64.74,
-              "stopPrices": {
-                "MA20": 61.77,
-                "最近回檔低點": 58.8,
-                "固定 7%": 56.54
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1524.TW",
-              "name": "耿鼎",
-              "industry": "汽車工業",
-              "baseIndustry": "汽車工業",
-              "close": 23.9,
-              "price": 23.9,
-              "date": "2026-12-16",
-              "return5": -1.65,
-              "return20": -1.44,
-              "return60": -7.9,
-              "relativeStrength20": 6.84,
-              "volumeRatio": 0.43,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 49.1,
-              "action": "出場",
-              "ma5": 23.88,
-              "ma10": 24.27,
-              "ma20": 24.1,
-              "ma60": 25.31,
-              "ma120": 26.24,
-              "stopPrices": {
-                "MA20": 24.1,
-                "最近回檔低點": 20.65,
-                "固定 7%": 22.23
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2065.TWO",
-              "name": "世豐",
-              "industry": "鋼鐵-不鏽鋼扣件",
-              "baseIndustry": "鋼鐵工業",
-              "close": 32.2,
-              "price": 32.2,
-              "date": "2026-12-16",
-              "return5": -1.23,
-              "return20": -2.28,
-              "return60": -8.65,
-              "relativeStrength20": 6.0,
-              "volumeRatio": 0.67,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 49.0,
-              "action": "出場",
-              "ma5": 32.35,
-              "ma10": 32.35,
-              "ma20": 32.27,
-              "ma60": 34.1,
-              "ma120": 34.1,
-              "stopPrices": {
-                "MA20": 32.27,
-                "最近回檔低點": 30.1,
-                "固定 7%": 29.95
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2063.TWO",
-              "name": "世鎧",
-              "industry": "鋼鐵工業",
-              "baseIndustry": "鋼鐵工業",
-              "close": 20.6,
-              "price": 20.6,
-              "date": "2026-12-16",
-              "return5": -4.19,
-              "return20": -2.83,
-              "return60": -4.79,
-              "relativeStrength20": 5.45,
-              "volumeRatio": 0.58,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 48.9,
-              "action": "出場",
-              "ma5": 21.02,
-              "ma10": 21.51,
-              "ma20": 21.62,
-              "ma60": 21.66,
-              "ma120": 21.77,
-              "stopPrices": {
-                "MA20": 21.62,
-                "最近回檔低點": 20.2,
-                "固定 7%": 19.16
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1339.TW",
-              "name": "昭輝",
-              "industry": "汽車工業",
-              "baseIndustry": "汽車工業",
-              "close": 37.15,
-              "price": 37.15,
-              "date": "2026-12-16",
-              "return5": 0.95,
-              "return20": -5.71,
-              "return60": -14.0,
-              "relativeStrength20": 2.57,
-              "volumeRatio": 0.97,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 48.7,
-              "action": "出場",
-              "ma5": 37.19,
-              "ma10": 37.07,
-              "ma20": 37.21,
-              "ma60": 40.05,
-              "ma120": 42.16,
-              "stopPrices": {
-                "MA20": 37.21,
-                "最近回檔低點": 35.7,
-                "固定 7%": 34.55
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1565.TWO",
-              "name": "精華",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 79.2,
-              "price": 79.2,
-              "date": "2026-12-16",
-              "return5": -3.77,
-              "return20": -4.12,
-              "return60": -17.93,
-              "relativeStrength20": 4.16,
-              "volumeRatio": 0.55,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 48.6,
-              "action": "出場",
-              "ma5": 80.5,
-              "ma10": 80.72,
-              "ma20": 80.61,
-              "ma60": 87.42,
-              "ma120": 91.53,
-              "stopPrices": {
-                "MA20": 80.61,
-                "最近回檔低點": 76.4,
-                "固定 7%": 73.66
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5287.TWO",
-              "name": "數字",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 117.5,
-              "price": 117.5,
-              "date": "2026-12-16",
-              "return5": -1.67,
-              "return20": -5.62,
-              "return60": -13.6,
-              "relativeStrength20": 2.66,
-              "volumeRatio": 0.84,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 48.5,
-              "action": "出場",
-              "ma5": 118.4,
-              "ma10": 118.9,
-              "ma20": 119.28,
-              "ma60": 128.49,
-              "ma120": 132.66,
-              "stopPrices": {
-                "MA20": 119.28,
-                "最近回檔低點": 115.5,
-                "固定 7%": 109.28
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4555.TW",
-              "name": "氣立",
-              "industry": "電機機械-自動化設備",
-              "baseIndustry": "電機機械",
-              "close": 33.0,
-              "price": 33.0,
-              "date": "2026-12-16",
-              "return5": -3.23,
-              "return20": -8.33,
-              "return60": -22.81,
-              "relativeStrength20": -0.05,
-              "volumeRatio": 0.87,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 47.5,
-              "action": "出場",
-              "ma5": 33.23,
-              "ma10": 33.97,
-              "ma20": 33.29,
-              "ma60": 38.37,
-              "ma120": 42.21,
-              "stopPrices": {
-                "MA20": 33.29,
-                "最近回檔低點": 29.9,
-                "固定 7%": 30.69
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2924.TWO",
-              "name": "宏太-KY",
-              "industry": "居家生活",
-              "baseIndustry": "居家生活",
-              "close": 16.2,
-              "price": 16.2,
-              "date": "2026-12-16",
-              "return5": -3.86,
-              "return20": -6.63,
-              "return60": -7.16,
-              "relativeStrength20": 1.65,
-              "volumeRatio": 1.07,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 46.8,
-              "action": "出場",
-              "ma5": 16.52,
-              "ma10": 16.59,
-              "ma20": 16.59,
-              "ma60": 17.61,
-              "ma120": 17.58,
-              "stopPrices": {
-                "MA20": 16.59,
-                "最近回檔低點": 15.5,
-                "固定 7%": 15.07
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "7716.TWO",
-              "name": "昱臺國際",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 21.5,
-              "price": 21.5,
-              "date": "2026-12-16",
-              "return5": -6.52,
-              "return20": -7.73,
-              "return60": -7.73,
-              "relativeStrength20": 0.56,
-              "volumeRatio": 1.44,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 46.1,
-              "action": "出場",
-              "ma5": 22.33,
-              "ma10": 22.67,
-              "ma20": 22.83,
-              "ma60": 23.7,
-              "ma120": 24.02,
-              "stopPrices": {
-                "MA20": 22.83,
-                "最近回檔低點": 20.65,
-                "固定 7%": 20.0
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2379.TW",
-              "name": "瑞昱",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 669.0,
-              "price": 669.0,
-              "date": "2026-12-16",
-              "return5": -5.91,
-              "return20": -8.86,
-              "return60": -6.43,
-              "relativeStrength20": -0.57,
-              "volumeRatio": 1.16,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 46.1,
-              "action": "出場",
-              "ma5": 658.4,
-              "ma10": 682.4,
-              "ma20": 697.85,
-              "ma60": 737.52,
-              "ma120": 739.01,
-              "stopPrices": {
-                "MA20": 697.85,
-                "最近回檔低點": 607.0,
-                "固定 7%": 622.17
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5211.TWO",
-              "name": "蒙恬",
-              "industry": "資訊服務業",
-              "baseIndustry": "資訊服務業",
-              "close": 16.3,
-              "price": 16.3,
-              "date": "2026-12-16",
-              "return5": -2.69,
-              "return20": -6.59,
-              "return60": -20.29,
-              "relativeStrength20": 1.69,
-              "volumeRatio": 0.47,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 45.7,
-              "action": "減碼",
-              "ma5": 16.49,
-              "ma10": 16.54,
-              "ma20": 16.03,
-              "ma60": 18.53,
-              "ma120": 19.31,
-              "stopPrices": {
-                "MA20": 16.03,
-                "最近回檔低點": 14.4,
-                "固定 7%": 15.16
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 603705.0,
-                "shares": 12269,
-                "lots": 12,
-                "oddLot": 269,
-                "stopPrice": 16.03,
-                "maxLoss": 3313.0,
-                "riskRewardTo8Pct": 4.83,
-                "firstTakeProfit": 17.6,
-                "secondTakeProfit": 18.74,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "2002.TW",
-              "name": "中鋼",
-              "industry": "鋼鐵-上游原料",
-              "baseIndustry": "鋼鐵工業",
-              "close": 16.95,
-              "price": 16.95,
-              "date": "2026-12-16",
-              "return5": -3.42,
-              "return20": -5.57,
-              "return60": -9.36,
-              "relativeStrength20": 2.71,
-              "volumeRatio": 0.77,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 45.4,
-              "action": "出場",
-              "ma5": 17.16,
-              "ma10": 17.32,
-              "ma20": 17.38,
-              "ma60": 18.46,
-              "ma120": 18.71,
-              "stopPrices": {
-                "MA20": 17.38,
-                "最近回檔低點": 16.7,
-                "固定 7%": 15.76
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "3034.TW",
-              "name": "聯詠",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 429.0,
-              "price": 429.0,
-              "date": "2026-12-16",
-              "return5": -2.28,
-              "return20": -6.33,
-              "return60": -21.28,
-              "relativeStrength20": 1.95,
-              "volumeRatio": 0.57,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 45.2,
-              "action": "出場",
-              "ma5": 433.6,
-              "ma10": 440.1,
-              "ma20": 439.9,
-              "ma60": 505.39,
-              "ma120": 515.15,
-              "stopPrices": {
-                "MA20": 439.9,
-                "最近回檔低點": 406.0,
-                "固定 7%": 398.97
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5210.TWO",
-              "name": "寶碩",
-              "industry": "資訊服務業",
-              "baseIndustry": "資訊服務業",
-              "close": 26.5,
-              "price": 26.5,
-              "date": "2026-12-16",
-              "return5": -2.93,
-              "return20": -7.34,
-              "return60": -8.78,
-              "relativeStrength20": 0.94,
-              "volumeRatio": 0.77,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 45.1,
-              "action": "出場",
-              "ma5": 26.68,
-              "ma10": 27.23,
-              "ma20": 27.68,
-              "ma60": 29.66,
-              "ma120": 29.43,
-              "stopPrices": {
-                "MA20": 27.68,
-                "最近回檔低點": 25.5,
-                "固定 7%": 24.64
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2064.TWO",
-              "name": "晉椿",
-              "industry": "鋼鐵工業",
-              "baseIndustry": "鋼鐵工業",
-              "close": 10.15,
-              "price": 10.15,
-              "date": "2026-12-16",
-              "return5": -4.25,
-              "return20": -10.57,
-              "return60": -15.06,
-              "relativeStrength20": -2.29,
-              "volumeRatio": 1.35,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 44.9,
-              "action": "出場",
-              "ma5": 10.36,
-              "ma10": 10.54,
-              "ma20": 10.81,
-              "ma60": 11.34,
-              "ma120": 11.99,
-              "stopPrices": {
-                "MA20": 10.81,
-                "最近回檔低點": 9.95,
-                "固定 7%": 9.44
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5278.TWO",
-              "name": "尚凡*",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 22.8,
-              "price": 22.8,
-              "date": "2026-12-16",
-              "return5": -2.36,
-              "return20": -8.06,
-              "return60": -4.4,
-              "relativeStrength20": 0.22,
-              "volumeRatio": 0.69,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 43.6,
-              "action": "出場",
-              "ma5": 23.08,
-              "ma10": 23.28,
-              "ma20": 23.41,
-              "ma60": 23.73,
-              "ma120": 24.01,
-              "stopPrices": {
-                "MA20": 23.41,
-                "最近回檔低點": 22.45,
-                "固定 7%": 21.2
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2916.TWO",
-              "name": "滿心",
-              "industry": "居家生活",
-              "baseIndustry": "居家生活",
-              "close": 34.0,
-              "price": 34.0,
-              "date": "2026-12-16",
-              "return5": -5.56,
-              "return20": -8.36,
-              "return60": -16.36,
-              "relativeStrength20": -0.08,
-              "volumeRatio": 1.15,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 43.6,
-              "action": "出場",
-              "ma5": 34.92,
-              "ma10": 35.84,
-              "ma20": 36.0,
-              "ma60": 38.5,
-              "ma120": 39.42,
-              "stopPrices": {
-                "MA20": 36.0,
-                "最近回檔低點": 34.0,
-                "固定 7%": 31.62
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "6661.TWO",
-              "name": "威健生技",
-              "industry": "生技醫療-製藥",
-              "baseIndustry": "生技醫療業",
-              "close": 13.7,
-              "price": 13.7,
-              "date": "2026-12-15",
-              "return5": -3.18,
-              "return20": -12.18,
-              "return60": -14.38,
-              "relativeStrength20": -3.9,
-              "volumeRatio": 1.19,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 43.2,
-              "action": "出場",
-              "ma5": 13.81,
-              "ma10": 13.99,
-              "ma20": 14.29,
-              "ma60": 15.72,
-              "ma120": 16.56,
-              "stopPrices": {
-                "MA20": 14.29,
-                "最近回檔低點": 12.8,
-                "固定 7%": 12.74
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2027.TW",
-              "name": "大成鋼",
-              "industry": "鋼鐵-不鏽鋼扣件",
-              "baseIndustry": "鋼鐵工業",
-              "close": 44.2,
-              "price": 44.2,
-              "date": "2026-12-16",
-              "return5": -4.95,
-              "return20": -4.84,
-              "return60": -6.16,
-              "relativeStrength20": 3.44,
-              "volumeRatio": 0.45,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 43.0,
-              "action": "出場",
-              "ma5": 44.79,
-              "ma10": 45.58,
-              "ma20": 45.21,
-              "ma60": 47.36,
-              "ma120": 46.32,
-              "stopPrices": {
-                "MA20": 45.21,
-                "最近回檔低點": 41.45,
-                "固定 7%": 41.11
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4207.TWO",
-              "name": "環泰",
-              "industry": "食品工業",
-              "baseIndustry": "食品工業",
-              "close": 17.35,
-              "price": 17.35,
-              "date": "2026-12-16",
-              "return5": -3.07,
-              "return20": -8.68,
-              "return60": -15.26,
-              "relativeStrength20": -0.4,
-              "volumeRatio": 1.1,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 42.9,
-              "action": "出場",
-              "ma5": 17.54,
-              "ma10": 17.79,
-              "ma20": 17.95,
-              "ma60": 19.42,
-              "ma120": 20.26,
-              "stopPrices": {
-                "MA20": 17.95,
-                "最近回檔低點": 17.05,
-                "固定 7%": 16.14
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5201.TWO",
-              "name": "凱衛",
-              "industry": "資訊服務業",
-              "baseIndustry": "資訊服務業",
-              "close": 25.25,
-              "price": 25.25,
-              "date": "2026-12-16",
-              "return5": -2.88,
-              "return20": -8.68,
-              "return60": -12.78,
-              "relativeStrength20": -0.4,
-              "volumeRatio": 0.64,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 42.9,
-              "action": "出場",
-              "ma5": 25.51,
-              "ma10": 26.36,
-              "ma20": 26.09,
-              "ma60": 27.24,
-              "ma120": 27.12,
-              "stopPrices": {
-                "MA20": 26.09,
-                "最近回檔低點": 24.1,
-                "固定 7%": 23.48
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2641.TWO",
-              "name": "正德",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 14.5,
-              "price": 14.5,
-              "date": "2026-12-16",
-              "return5": -5.54,
-              "return20": -6.75,
-              "return60": -17.61,
-              "relativeStrength20": 1.53,
-              "volumeRatio": 0.76,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 42.8,
-              "action": "出場",
-              "ma5": 14.8,
-              "ma10": 15.14,
-              "ma20": 15.05,
-              "ma60": 16.2,
-              "ma120": 16.93,
-              "stopPrices": {
-                "MA20": 15.05,
-                "最近回檔低點": 13.8,
-                "固定 7%": 13.49
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "8924.TWO",
-              "name": "大田",
-              "industry": "運動休閒",
-              "baseIndustry": "運動休閒",
-              "close": 36.75,
-              "price": 36.75,
-              "date": "2026-12-16",
-              "return5": 0.14,
-              "return20": -7.55,
-              "return60": -26.35,
-              "relativeStrength20": 0.73,
-              "volumeRatio": 0.64,
-              "signal": "減碼警示",
-              "bucket": "exit",
-              "score": 42.5,
-              "action": "減碼",
-              "ma5": 36.64,
-              "ma10": 37.17,
-              "ma20": 36.36,
-              "ma60": 42.47,
-              "ma120": 47.95,
-              "stopPrices": {
-                "MA20": 36.36,
-                "最近回檔低點": 32.5,
-                "固定 7%": 34.18
-              },
-              "positionSizing": {
-                "valid": true,
-                "riskAmount": 10000.0,
-                "positionValue": 200000.0,
-                "rawPositionValue": 954544.0,
-                "shares": 5442,
-                "lots": 5,
-                "oddLot": 442,
-                "stopPrice": 36.36,
-                "maxLoss": 2095.0,
-                "riskRewardTo8Pct": 7.64,
-                "firstTakeProfit": 39.69,
-                "secondTakeProfit": 42.26,
-                "exceedsSingleLimit": true,
-                "exceedsIndustryLimit": false
-              }
-            },
-            {
-              "code": "1593.TWO",
-              "name": "祺驊",
-              "industry": "運動休閒",
-              "baseIndustry": "運動休閒",
-              "close": 30.15,
-              "price": 30.15,
-              "date": "2026-12-16",
-              "return5": -1.47,
-              "return20": -5.78,
-              "return60": -4.44,
-              "relativeStrength20": 2.5,
-              "volumeRatio": 0.43,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 42.3,
-              "action": "出場",
-              "ma5": 30.27,
-              "ma10": 30.4,
-              "ma20": 30.53,
-              "ma60": 31.08,
-              "ma120": 31.01,
-              "stopPrices": {
-                "MA20": 30.53,
-                "最近回檔低點": 29.95,
-                "固定 7%": 28.04
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2377.TW",
-              "name": "微星",
-              "industry": "電腦週邊-品牌通路",
-              "baseIndustry": "電腦及週邊設備業",
-              "close": 120.0,
-              "price": 120.0,
-              "date": "2026-12-16",
-              "return5": -5.51,
-              "return20": -8.75,
-              "return60": -21.57,
-              "relativeStrength20": -0.46,
-              "volumeRatio": 0.81,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 41.9,
-              "action": "出場",
-              "ma5": 118.8,
-              "ma10": 123.1,
-              "ma20": 124.88,
-              "ma60": 143.18,
-              "ma120": 145.53,
-              "stopPrices": {
-                "MA20": 124.88,
-                "最近回檔低點": 110.5,
-                "固定 7%": 111.6
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1599.TWO",
-              "name": "宏佳騰",
-              "industry": "電機機械",
-              "baseIndustry": "電機機械",
-              "close": 20.5,
-              "price": 20.5,
-              "date": "2026-12-16",
-              "return5": -5.31,
-              "return20": -8.89,
-              "return60": -11.26,
-              "relativeStrength20": -0.61,
-              "volumeRatio": 0.7,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 41.7,
-              "action": "出場",
-              "ma5": 20.79,
-              "ma10": 21.08,
-              "ma20": 21.27,
-              "ma60": 22.15,
-              "ma120": 22.77,
-              "stopPrices": {
-                "MA20": 21.27,
-                "最近回檔低點": 20.1,
-                "固定 7%": 19.07
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1522.TW",
-              "name": "堤維西",
-              "industry": "汽車工業",
-              "baseIndustry": "汽車工業",
-              "close": 20.75,
-              "price": 20.75,
-              "date": "2026-12-16",
-              "return5": -1.19,
-              "return20": -9.39,
-              "return60": -19.73,
-              "relativeStrength20": -1.11,
-              "volumeRatio": 0.69,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 41.2,
-              "action": "出場",
-              "ma5": 20.67,
-              "ma10": 20.79,
-              "ma20": 21.03,
-              "ma60": 24.14,
-              "ma120": 26.2,
-              "stopPrices": {
-                "MA20": 21.03,
-                "最近回檔低點": 19.8,
-                "固定 7%": 19.3
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1295.TWO",
-              "name": "生合",
-              "industry": "食品工業",
-              "baseIndustry": "食品工業",
-              "close": 39.0,
-              "price": 39.0,
-              "date": "2026-12-16",
-              "return5": -2.5,
-              "return20": -6.92,
-              "return60": -12.36,
-              "relativeStrength20": 1.36,
-              "volumeRatio": 0.43,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 41.1,
-              "action": "出場",
-              "ma5": 38.61,
-              "ma10": 39.02,
-              "ma20": 39.1,
-              "ma60": 43.66,
-              "ma120": 45.31,
-              "stopPrices": {
-                "MA20": 39.1,
-                "最近回檔低點": 35.7,
-                "固定 7%": 36.27
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4609.TWO",
-              "name": "唐鋒",
-              "industry": "居家生活",
-              "baseIndustry": "居家生活",
-              "close": 3.68,
-              "price": 3.68,
-              "date": "2026-12-16",
-              "return5": -7.3,
-              "return20": -10.24,
-              "return60": -13.21,
-              "relativeStrength20": -1.96,
-              "volumeRatio": 1.16,
-              "signal": "停損警示",
-              "bucket": "exit",
-              "score": 40.8,
-              "action": "出場",
-              "ma5": 3.77,
-              "ma10": 3.86,
-              "ma20": 3.94,
-              "ma60": 4.25,
-              "ma120": 4.52,
-              "stopPrices": {
-                "MA20": 3.94,
-                "最近回檔低點": 3.68,
-                "固定 7%": 3.42
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5603.TWO",
-              "name": "陸海",
-              "industry": "航運業",
-              "baseIndustry": "航運業",
-              "close": 12.55,
-              "price": 12.55,
-              "date": "2026-12-16",
-              "return5": -7.38,
-              "return20": -7.72,
-              "return60": -7.04,
-              "relativeStrength20": 0.56,
-              "volumeRatio": 0.71,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 40.5,
-              "action": "出場",
               "ma5": 12.93,
-              "ma10": 13.22,
-              "ma20": 13.2,
-              "ma60": 13.55,
-              "ma120": 13.93,
+              "ma10": 12.92,
+              "ma20": 12.77,
+              "ma60": 13.31,
+              "ma120": 13.76,
               "stopPrices": {
-                "MA20": 13.2,
-                "最近回檔低點": 11.95,
-                "固定 7%": 11.67
+                "MA20": 12.77,
+                "最近回檔低點": 11.65,
+                "固定 7%": 12.0
               },
               "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1781.TWO",
-              "name": "合世",
-              "industry": "生技醫療業",
-              "baseIndustry": "生技醫療業",
-              "close": 7.16,
-              "price": 7.16,
-              "date": "2026-12-16",
-              "return5": -6.89,
-              "return20": -13.84,
-              "return60": -28.76,
-              "relativeStrength20": -5.56,
-              "volumeRatio": 1.36,
-              "signal": "停損警示",
-              "bucket": "exit",
-              "score": 40.4,
-              "action": "出場",
-              "ma5": 7.38,
-              "ma10": 7.55,
-              "ma20": 7.74,
-              "ma60": 8.93,
-              "ma120": 10.05,
-              "stopPrices": {
-                "MA20": 7.74,
-                "最近回檔低點": 7.12,
-                "固定 7%": 6.66
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2454.TW",
-              "name": "聯發科",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 3510.0,
-              "price": 3510.0,
-              "date": "2026-12-16",
-              "return5": -2.64,
-              "return20": -10.91,
-              "return60": -22.0,
-              "relativeStrength20": -2.63,
-              "volumeRatio": 0.77,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 39.5,
-              "action": "出場",
-              "ma5": 3519.0,
-              "ma10": 3654.5,
-              "ma20": 3723.0,
-              "ma60": 4120.17,
-              "ma120": 4062.5,
-              "stopPrices": {
-                "MA20": 3723.0,
-                "最近回檔低點": 3165.0,
-                "固定 7%": 3264.3
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2070.TWO",
-              "name": "精湛",
-              "industry": "電機機械",
-              "baseIndustry": "電機機械",
-              "close": 45.05,
-              "price": 45.05,
-              "date": "2026-12-16",
-              "return5": -2.49,
-              "return20": -8.99,
-              "return60": -26.99,
-              "relativeStrength20": -0.71,
-              "volumeRatio": 0.29,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 39.0,
-              "action": "出場",
-              "ma5": 45.27,
-              "ma10": 46.52,
-              "ma20": 45.98,
-              "ma60": 54.21,
-              "ma120": 56.95,
-              "stopPrices": {
-                "MA20": 45.98,
-                "最近回檔低點": 38.5,
-                "固定 7%": 41.9
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1512.TW",
-              "name": "瑞利",
-              "industry": "汽車工業",
-              "baseIndustry": "汽車工業",
-              "close": 5.08,
-              "price": 5.08,
-              "date": "2026-12-16",
-              "return5": -0.78,
-              "return20": -10.56,
-              "return60": -17.93,
-              "relativeStrength20": -2.28,
-              "volumeRatio": 0.46,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 37.9,
-              "action": "出場",
-              "ma5": 5.1,
-              "ma10": 5.1,
-              "ma20": 5.13,
-              "ma60": 5.83,
-              "ma120": 6.23,
-              "stopPrices": {
-                "MA20": 5.13,
-                "最近回檔低點": 4.73,
-                "固定 7%": 4.72
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "8933.TWO",
-              "name": "愛地雅",
-              "industry": "運動休閒",
-              "baseIndustry": "運動休閒",
-              "close": 3.37,
-              "price": 3.37,
-              "date": "2026-12-16",
-              "return5": -3.16,
-              "return20": -9.89,
-              "return60": -25.11,
-              "relativeStrength20": -1.61,
-              "volumeRatio": 0.63,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 37.6,
-              "action": "出場",
-              "ma5": 3.37,
-              "ma10": 3.39,
-              "ma20": 3.5,
-              "ma60": 4.06,
-              "ma120": 4.29,
-              "stopPrices": {
-                "MA20": 3.5,
-                "最近回檔低點": 3.17,
-                "固定 7%": 3.13
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2022.TW",
-              "name": "聚亨",
-              "industry": "鋼鐵-不鏽鋼扣件",
-              "baseIndustry": "鋼鐵工業",
-              "close": 5.32,
-              "price": 5.32,
-              "date": "2026-12-16",
-              "return5": -4.14,
-              "return20": -12.07,
-              "return60": -25.91,
-              "relativeStrength20": -3.79,
-              "volumeRatio": 1.11,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 37.6,
-              "action": "出場",
-              "ma5": 5.38,
-              "ma10": 5.52,
-              "ma20": 5.65,
-              "ma60": 6.47,
-              "ma120": 7.07,
-              "stopPrices": {
-                "MA20": 5.65,
-                "最近回檔低點": 5.08,
-                "固定 7%": 4.95
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4966.TWO",
-              "name": "譜瑞-KY",
-              "industry": "半導體-IC設計",
-              "baseIndustry": "半導體業",
-              "close": 356.0,
-              "price": 356.0,
-              "date": "2026-12-16",
-              "return5": -4.69,
-              "return20": -11.55,
-              "return60": -35.97,
-              "relativeStrength20": -3.27,
-              "volumeRatio": 0.53,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 37.3,
-              "action": "出場",
-              "ma5": 357.3,
-              "ma10": 368.65,
-              "ma20": 372.8,
-              "ma60": 459.78,
-              "ma120": 524.96,
-              "stopPrices": {
-                "MA20": 372.8,
-                "最近回檔低點": 325.5,
-                "固定 7%": 331.08
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "7743.TWO",
-              "name": "金利食安",
-              "industry": "食品工業",
-              "baseIndustry": "食品工業",
-              "close": 19.0,
-              "price": 19.0,
-              "date": "2026-12-15",
-              "return5": -2.56,
-              "return20": -7.99,
-              "return60": -19.83,
-              "relativeStrength20": 0.29,
-              "volumeRatio": 0.29,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 36.9,
-              "action": "出場",
-              "ma5": 19.34,
-              "ma10": 19.6,
-              "ma20": 19.7,
-              "ma60": 22.26,
-              "ma120": 21.59,
-              "stopPrices": {
-                "MA20": 19.7,
-                "最近回檔低點": 18.0,
-                "固定 7%": 17.67
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2014.TW",
-              "name": "中鴻",
-              "industry": "鋼鐵-上游原料",
-              "baseIndustry": "鋼鐵工業",
-              "close": 12.5,
-              "price": 12.5,
-              "date": "2026-12-16",
-              "return5": -7.75,
-              "return20": -11.66,
-              "return60": -24.47,
-              "relativeStrength20": -3.38,
-              "volumeRatio": 0.84,
-              "signal": "停損警示",
-              "bucket": "exit",
-              "score": 36.8,
-              "action": "出場",
-              "ma5": 12.94,
-              "ma10": 13.22,
-              "ma20": 13.25,
-              "ma60": 15.28,
-              "ma120": 16.2,
-              "stopPrices": {
-                "MA20": 13.25,
-                "最近回檔低點": 12.25,
-                "固定 7%": 11.62
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2357.TW",
-              "name": "華碩",
-              "industry": "電腦週邊-品牌通路",
-              "baseIndustry": "電腦及週邊設備業",
-              "close": 737.0,
-              "price": 737.0,
-              "date": "2026-12-16",
-              "return5": -3.66,
-              "return20": -12.37,
-              "return60": -22.26,
-              "relativeStrength20": -4.09,
-              "volumeRatio": 0.8,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 36.6,
-              "action": "出場",
-              "ma5": 742.0,
-              "ma10": 760.9,
-              "ma20": 777.1,
-              "ma60": 883.43,
-              "ma120": 859.42,
-              "stopPrices": {
-                "MA20": 777.1,
-                "最近回檔低點": 700.0,
-                "固定 7%": 685.41
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4529.TWO",
-              "name": "淳紳",
-              "industry": "其他業",
-              "baseIndustry": "其他業",
-              "close": 2.51,
-              "price": 2.51,
-              "date": "2026-12-16",
-              "return5": -10.36,
-              "return20": -15.77,
-              "return60": -27.25,
-              "relativeStrength20": -7.49,
-              "volumeRatio": 1.84,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 35.6,
-              "action": "出場",
-              "ma5": 2.63,
-              "ma10": 2.74,
-              "ma20": 2.83,
-              "ma60": 3.11,
-              "ma120": 3.55,
-              "stopPrices": {
-                "MA20": 2.83,
-                "最近回檔低點": 2.19,
-                "固定 7%": 2.33
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "6846.TWO",
-              "name": "綠茵",
-              "industry": "食品工業",
-              "baseIndustry": "食品工業",
-              "close": 40.3,
-              "price": 40.3,
-              "date": "2026-12-16",
-              "return5": -1.23,
-              "return20": -14.26,
-              "return60": -31.46,
-              "relativeStrength20": -5.97,
-              "volumeRatio": 1.25,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 35.0,
-              "action": "出場",
-              "ma5": 40.31,
-              "ma10": 41.39,
-              "ma20": 43.73,
-              "ma60": 51.7,
-              "ma120": 56.22,
-              "stopPrices": {
-                "MA20": 43.73,
-                "最近回檔低點": 39.0,
-                "固定 7%": 37.48
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2949.TWO",
-              "name": "欣新網",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 48.2,
-              "price": 48.2,
-              "date": "2026-12-16",
-              "return5": -5.49,
-              "return20": -23.0,
-              "return60": -25.85,
-              "relativeStrength20": -14.72,
-              "volumeRatio": 1.36,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 34.4,
-              "action": "出場",
-              "ma5": 49.27,
-              "ma10": 50.41,
-              "ma20": 51.65,
-              "ma60": 59.83,
-              "ma120": 62.25,
-              "stopPrices": {
-                "MA20": 51.65,
-                "最近回檔低點": 47.45,
-                "固定 7%": 44.83
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5013.TWO",
-              "name": "強新",
-              "industry": "鋼鐵工業",
-              "baseIndustry": "鋼鐵工業",
-              "close": 39.3,
-              "price": 39.3,
-              "date": "2026-12-16",
-              "return5": -5.76,
-              "return20": -37.62,
-              "return60": 31.88,
-              "relativeStrength20": -29.34,
-              "volumeRatio": 1.6,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 33.8,
-              "action": "出場",
-              "ma5": 40.6,
-              "ma10": 42.59,
-              "ma20": 45.26,
-              "ma60": 48.84,
-              "ma120": 37.91,
-              "stopPrices": {
-                "MA20": 45.26,
-                "最近回檔低點": 36.15,
-                "固定 7%": 36.55
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2066.TWO",
-              "name": "世德",
-              "industry": "電機機械",
-              "baseIndustry": "電機機械",
-              "close": 39.8,
-              "price": 39.8,
-              "date": "2026-12-16",
-              "return5": -2.21,
-              "return20": -14.22,
-              "return60": -23.9,
-              "relativeStrength20": -5.94,
-              "volumeRatio": 0.42,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 33.1,
-              "action": "出場",
-              "ma5": 40.04,
-              "ma10": 40.43,
-              "ma20": 40.98,
-              "ma60": 47.53,
-              "ma120": 53.72,
-              "stopPrices": {
-                "MA20": 40.98,
-                "最近回檔低點": 38.6,
-                "固定 7%": 37.01
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "3313.TWO",
-              "name": "斐成",
-              "industry": "其他業",
-              "baseIndustry": "其他業",
-              "close": 7.71,
-              "price": 7.71,
-              "date": "2026-12-16",
-              "return5": -3.62,
-              "return20": -13.76,
-              "return60": -26.22,
-              "relativeStrength20": -5.48,
-              "volumeRatio": 0.75,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 33.1,
-              "action": "出場",
-              "ma5": 7.89,
-              "ma10": 7.98,
-              "ma20": 8.02,
-              "ma60": 9.35,
-              "ma120": 10.17,
-              "stopPrices": {
-                "MA20": 8.02,
-                "最近回檔低點": 7.48,
-                "固定 7%": 7.17
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "6535.TWO",
-              "name": "順藥",
-              "industry": "生技醫療-製藥",
-              "baseIndustry": "生技醫療業",
-              "close": 68.7,
-              "price": 68.7,
-              "date": "2026-12-16",
-              "return5": -3.92,
-              "return20": -17.53,
-              "return60": -9.84,
-              "relativeStrength20": -9.25,
-              "volumeRatio": 0.62,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 32.2,
-              "action": "出場",
-              "ma5": 69.8,
-              "ma10": 70.11,
-              "ma20": 71.07,
-              "ma60": 75.05,
-              "ma120": 81.35,
-              "stopPrices": {
-                "MA20": 71.07,
-                "最近回檔低點": 65.0,
-                "固定 7%": 63.89
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "4154.TWO",
-              "name": "樂威科-KY",
-              "industry": "其他業",
-              "baseIndustry": "其他業",
-              "close": 9.43,
-              "price": 9.43,
-              "date": "2026-12-16",
-              "return5": -6.17,
-              "return20": -12.28,
-              "return60": -16.18,
-              "relativeStrength20": -4.0,
-              "volumeRatio": 0.44,
-              "signal": "停損警示",
-              "bucket": "exit",
-              "score": 31.1,
-              "action": "出場",
-              "ma5": 9.72,
-              "ma10": 9.89,
-              "ma20": 10.07,
-              "ma60": 11.2,
-              "ma120": 11.65,
-              "stopPrices": {
-                "MA20": 10.07,
-                "最近回檔低點": 9.43,
-                "固定 7%": 8.77
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "3687.TWO",
-              "name": "歐買尬",
-              "industry": "數位雲端",
-              "baseIndustry": "數位雲端",
-              "close": 40.05,
-              "price": 40.05,
-              "date": "2026-12-16",
-              "return5": -2.2,
-              "return20": -17.08,
-              "return60": -34.34,
-              "relativeStrength20": -8.8,
-              "volumeRatio": 0.36,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 29.9,
-              "action": "出場",
-              "ma5": 40.62,
-              "ma10": 41.2,
-              "ma20": 40.89,
-              "ma60": 52.26,
-              "ma120": 60.1,
-              "stopPrices": {
-                "MA20": 40.89,
-                "最近回檔低點": 35.55,
-                "固定 7%": 37.25
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "2941.TWO",
-              "name": "米斯特",
-              "industry": "居家生活",
-              "baseIndustry": "居家生活",
-              "close": 20.95,
-              "price": 20.95,
-              "date": "2026-12-16",
-              "return5": 2.7,
-              "return20": -17.84,
-              "return60": -30.17,
-              "relativeStrength20": -9.56,
-              "volumeRatio": 0.97,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 28.2,
-              "action": "出場",
-              "ma5": 21.54,
-              "ma10": 22.19,
-              "ma20": 23.21,
-              "ma60": 27.74,
-              "ma120": 29.83,
-              "stopPrices": {
-                "MA20": 23.21,
-                "最近回檔低點": 19.6,
-                "固定 7%": 19.48
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "3284.TWO",
-              "name": "太普高",
-              "industry": "其他業",
-              "baseIndustry": "其他業",
-              "close": 13.2,
-              "price": 13.2,
-              "date": "2026-12-16",
-              "return5": -10.2,
-              "return20": -20.96,
-              "return60": -33.5,
-              "relativeStrength20": -12.68,
-              "volumeRatio": 1.12,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 27.0,
-              "action": "出場",
-              "ma5": 13.98,
-              "ma10": 14.48,
-              "ma20": 14.82,
-              "ma60": 17.7,
-              "ma120": 20.25,
-              "stopPrices": {
-                "MA20": 14.82,
-                "最近回檔低點": 12.35,
-                "固定 7%": 12.28
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "5202.TWO",
-              "name": "力新",
-              "industry": "資訊服務業",
-              "baseIndustry": "資訊服務業",
-              "close": 14.55,
-              "price": 14.55,
-              "date": "2026-12-16",
-              "return5": -7.32,
-              "return20": -19.17,
-              "return60": 3.93,
-              "relativeStrength20": -10.89,
-              "volumeRatio": 0.59,
-              "signal": "出場警示",
-              "bucket": "exit",
-              "score": 26.4,
-              "action": "出場",
-              "ma5": 15.32,
-              "ma10": 16.08,
-              "ma20": 16.39,
-              "ma60": 16.0,
-              "ma120": 14.41,
-              "stopPrices": {
-                "MA20": 16.39,
-                "最近回檔低點": 13.6,
-                "固定 7%": 13.53
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
-              }
-            },
-            {
-              "code": "1796.TWO",
-              "name": "金穎生技",
-              "industry": "食品工業",
-              "baseIndustry": "食品工業",
-              "close": 20.7,
-              "price": 20.7,
-              "date": "2026-12-16",
-              "return5": -10.78,
-              "return20": -23.33,
-              "return60": -29.83,
-              "relativeStrength20": -15.05,
-              "volumeRatio": 1.08,
-              "signal": "停損警示",
-              "bucket": "exit",
-              "score": 26.2,
-              "action": "出場",
-              "ma5": 21.54,
-              "ma10": 22.74,
-              "ma20": 23.62,
-              "ma60": 26.84,
-              "ma120": 28.88,
-              "stopPrices": {
-                "MA20": 23.62,
-                "最近回檔低點": 20.4,
-                "固定 7%": 19.25
-              },
-              "positionSizing": {
-                "valid": false,
-                "message": "停損價高於或等於進場價，無法計算部位。"
+                "valid": true,
+                "riskAmount": 10000.0,
+                "positionValue": 200000.0,
+                "rawPositionValue": 973588.0,
+                "shares": 15503,
+                "lots": 15,
+                "oddLot": 503,
+                "stopPrice": 12.77,
+                "maxLoss": 2054.0,
+                "riskRewardTo8Pct": 7.79,
+                "firstTakeProfit": 13.93,
+                "secondTakeProfit": 14.83,
+                "exceedsSingleLimit": true,
+                "exceedsIndustryLimit": false
               }
             }
           ]
@@ -750400,36 +746827,11 @@
         "status": "needs_sponsor",
         "source": "FinMind TaiwanStockTradingDailyReport",
         "sourceNote": "目前的 FINMIND_TOKEN 可登入，但 TaiwanStockTradingDailyReport 需要 FinMind Sponsor 權限。",
-        "generatedAt": "2026-12-16 15:47:37",
+        "generatedAt": "2026-12-16 22:53:39",
         "date": "2026-12-16",
         "targets": 36,
         "items": [],
         "errors": [
-          {
-            "code": "3653",
-            "name": "健策",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "2454",
-            "name": "聯發科",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "2345",
-            "name": "智邦",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "6510",
-            "name": "精測",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
-          {
-            "code": "6285",
-            "name": "啟碁",
-            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-          },
           {
             "code": "2330",
             "name": "台積電",
@@ -750446,13 +746848,38 @@
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
-            "code": "6874",
-            "name": "倍力",
+            "code": "2454",
+            "name": "聯發科",
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           },
           {
-            "code": "3105",
-            "name": "穩懋",
+            "code": "2345",
+            "name": "智邦",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "3653",
+            "name": "健策",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "6510",
+            "name": "精測",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "6285",
+            "name": "啟碁",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "1760",
+            "name": "寶齡富錦",
+            "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+          },
+          {
+            "code": "1516",
+            "name": "川飛",
             "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
           }
         ]
