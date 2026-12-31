@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "market_breadth": 2.33,
+  "market_breadth": 2.36,
   "strategies": {
     "momentum": [
       {
@@ -177,16 +177,38 @@
         "price": 15.65,
         "date": "2026-12-31",
         "fundamentals": {
-          "pe": 999,
+          "pe": 521.6667,
           "growth": null,
-          "rev_yoy": null,
+          "rev_yoy": 0.086,
           "rev_qoq": null,
-          "quarters": []
+          "quarters": [
+            {
+              "date": "2026-09",
+              "revenue": 484618000.0,
+              "qoq": 0.006555034457548052
+            },
+            {
+              "date": "2026-06",
+              "revenue": 481462000.0,
+              "qoq": 0.14610887346340257
+            },
+            {
+              "date": "2026-03",
+              "revenue": 420084000.0,
+              "qoq": -0.07934865984352057
+            },
+            {
+              "date": "2025-12",
+              "revenue": 456290000.0,
+              "qoq": 0.022521513087128003
+            }
+          ]
         },
-        "score": 3,
+        "score": 4,
         "reasons": [
           "(基礎) 創季新高 +3分",
-          "(基礎) 量增1.2倍"
+          "(基礎) 量增1.2倍",
+          "(加分) 營收正成長 (+1分)"
         ]
       }
     ],
@@ -1320,7 +1342,7 @@
         "price": 58.8,
         "date": "2026-12-31",
         "fundamentals": {
-          "pe": 27.348835,
+          "pe": 27.476633,
           "growth": -0.981,
           "rev_yoy": 0.067,
           "rev_qoq": null,
@@ -2370,75 +2392,17 @@
         "name": "欣興",
         "industry": "電子零組件業",
         "side": "buy",
-        "buy_count": 3,
-        "sell_count": 1,
-        "same_side_count": 3,
-        "etf_count": 4,
-        "net_signal": 2,
-        "net_shares": 2310000,
-        "net_amount": 1448370000,
-        "buy_amount": 1454640000,
-        "sell_amount": -6270000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00406A",
-            "etf_name": "主動中信台灣收益",
-            "issuer": "中國信託",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 2000000,
-            "amount": 1254000000
-          },
-          {
-            "etf_code": "00410A",
-            "etf_name": "主動永豐科技趨勢",
-            "issuer": "永豐",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 20000,
-            "amount": 12540000
-          },
-          {
-            "etf_code": "00982A",
-            "etf_name": "主動群益台灣強棒",
-            "issuer": "群益",
-            "side": "buy",
-            "action": "added",
-            "shares_delta": 300000,
-            "amount": 188100000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -10000,
-            "amount": -6270000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2383",
-        "name": "台光電",
-        "industry": "電子零組件業",
-        "side": "sell",
-        "buy_count": 1,
-        "sell_count": 2,
+        "buy_count": 2,
+        "sell_count": 0,
         "same_side_count": 2,
-        "etf_count": 3,
-        "net_signal": -1,
-        "net_shares": 79500,
-        "net_amount": 267915000,
-        "buy_amount": 337000000,
-        "sell_amount": -69085000,
+        "etf_count": 2,
+        "net_signal": 2,
+        "net_shares": 1604000,
+        "net_amount": 1005708000,
+        "buy_amount": 1005708000,
+        "sell_amount": 0,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
             "etf_code": "00406A",
@@ -2446,26 +2410,17 @@
             "issuer": "中國信託",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 100000,
-            "amount": 337000000
+            "shares_delta": 1600000,
+            "amount": 1003200000
           },
           {
-            "etf_code": "00408A",
-            "etf_name": "主動第一金優股息",
-            "issuer": "第一金",
-            "side": "sell",
-            "action": "removed",
-            "shares_delta": -8500,
-            "amount": -28645000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -12000,
-            "amount": -40440000
+            "etf_code": "00419A",
+            "etf_name": "主動施羅德AI台股",
+            "issuer": "",
+            "side": "buy",
+            "action": "increased",
+            "shares_delta": 4000,
+            "amount": 2508000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -2473,168 +2428,39 @@
         "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
       },
       {
-        "code": "6488",
-        "name": "環球晶",
+        "code": "2330",
+        "name": "台積電",
         "industry": "半導體業",
-        "side": "buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": 2,
-        "net_shares": 421000,
-        "net_amount": 254284000,
-        "buy_amount": 254284000,
-        "sell_amount": 0,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00985A",
-            "etf_name": "主動野村台灣50",
-            "issuer": "野村",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 361000,
-            "amount": 218044000
-          },
-          {
-            "etf_code": "00995A",
-            "etf_name": "主動中信台灣卓越",
-            "issuer": "中國信託",
-            "side": "buy",
-            "action": "added",
-            "shares_delta": 60000,
-            "amount": 36240000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "industry": "電子零組件業",
-        "side": "buy",
-        "buy_count": 2,
-        "sell_count": 1,
-        "same_side_count": 2,
-        "etf_count": 3,
-        "net_signal": 1,
-        "net_shares": 125000,
-        "net_amount": 139375000,
-        "buy_amount": 194010000,
-        "sell_amount": -54635000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00406A",
-            "etf_name": "主動中信台灣收益",
-            "issuer": "中國信託",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 170000,
-            "amount": 189550000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 4000,
-            "amount": 4460000
-          },
-          {
-            "etf_code": "00996A",
-            "etf_name": "主動兆豐台灣豐收",
-            "issuer": "兆豐",
-            "side": "sell",
-            "action": "removed",
-            "shares_delta": -49000,
-            "amount": -54635000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "industry": "通信網路業",
-        "side": "buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": 2,
-        "net_shares": 74000,
-        "net_amount": 138750000,
-        "buy_amount": 138750000,
-        "sell_amount": 0,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00403A",
-            "etf_name": "主動統一升級50",
-            "issuer": "統一",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 70000,
-            "amount": 131250000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 4000,
-            "amount": 7500000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2327",
-        "name": "國巨*",
-        "industry": "電子零組件業",
         "side": "mixed",
         "buy_count": 1,
         "sell_count": 1,
         "same_side_count": 1,
         "etf_count": 2,
         "net_signal": 0,
-        "net_shares": 411000,
-        "net_amount": 137274000,
-        "buy_amount": 169672000,
-        "sell_amount": -32398000,
+        "net_shares": 438000,
+        "net_amount": 941700000,
+        "buy_amount": 1075000000,
+        "sell_amount": -133300000,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
-            "etf_code": "00985A",
-            "etf_name": "主動野村台灣50",
-            "issuer": "野村",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 508000,
-            "amount": 169672000
+            "etf_code": "00400A",
+            "etf_name": "主動國泰動能高息",
+            "issuer": "國泰",
+            "side": "sell",
+            "action": "decreased",
+            "shares_delta": -62000,
+            "amount": -133300000
           },
           {
-            "etf_code": "00996A",
-            "etf_name": "主動兆豐台灣豐收",
-            "issuer": "兆豐",
-            "side": "sell",
-            "action": "removed",
-            "shares_delta": -97000,
-            "amount": -32398000
+            "etf_code": "00406A",
+            "etf_name": "主動中信台灣收益",
+            "issuer": "中國信託",
+            "side": "buy",
+            "action": "increased",
+            "shares_delta": 500000,
+            "amount": 1075000000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -2646,18 +2472,27 @@
         "name": "瑞昱",
         "industry": "半導體業",
         "side": "buy",
-        "buy_count": 2,
+        "buy_count": 3,
         "sell_count": 0,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": 2,
-        "net_shares": 104000,
-        "net_amount": 99736000,
-        "buy_amount": 99736000,
+        "same_side_count": 3,
+        "etf_count": 3,
+        "net_signal": 3,
+        "net_shares": 397000,
+        "net_amount": 380723000,
+        "buy_amount": 380723000,
         "sell_amount": 0,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
+          {
+            "etf_code": "00400A",
+            "etf_name": "主動國泰動能高息",
+            "issuer": "國泰",
+            "side": "buy",
+            "action": "increased",
+            "shares_delta": 262000,
+            "amount": 251258000
+          },
           {
             "etf_code": "00403A",
             "etf_name": "主動統一升級50",
@@ -2668,142 +2503,13 @@
             "amount": 95900000
           },
           {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 4000,
-            "amount": 3836000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2891",
-        "name": "中信金",
-        "industry": "金融保險業",
-        "side": "buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": 2,
-        "net_shares": 1200000,
-        "net_amount": 69480000,
-        "buy_amount": 69480000,
-        "sell_amount": 0,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00403A",
-            "etf_name": "主動統一升級50",
-            "issuer": "統一",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 1000000,
-            "amount": 57900000
-          },
-          {
-            "etf_code": "00408A",
-            "etf_name": "主動第一金優股息",
-            "issuer": "第一金",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 200000,
-            "amount": 11580000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "3044",
-        "name": "健鼎",
-        "industry": "電子零組件業",
-        "side": "buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": 2,
-        "net_shares": 117000,
-        "net_amount": 58441500,
-        "buy_amount": 58441500,
-        "sell_amount": 0,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00991A",
-            "etf_name": "主動復華未來50",
+            "etf_code": "00418A",
+            "etf_name": "主動復華台灣新星",
             "issuer": "復華",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 110000,
-            "amount": 54945000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 7000,
-            "amount": 3496500
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2603",
-        "name": "長榮",
-        "industry": "航運業",
-        "side": "buy",
-        "buy_count": 3,
-        "sell_count": 0,
-        "same_side_count": 3,
-        "etf_count": 3,
-        "net_signal": 3,
-        "net_shares": 185000,
-        "net_amount": 50135000,
-        "buy_amount": 50135000,
-        "sell_amount": 0,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00408A",
-            "etf_name": "主動第一金優股息",
-            "issuer": "第一金",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 45000,
-            "amount": 12195000
-          },
-          {
-            "etf_code": "00991A",
-            "etf_name": "主動復華未來50",
-            "issuer": "復華",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 100000,
-            "amount": 27100000
-          },
-          {
-            "etf_code": "00994A",
-            "etf_name": "主動第一金台股優",
-            "issuer": "第一金",
-            "side": "buy",
-            "action": "added",
-            "shares_delta": 40000,
-            "amount": 10840000
+            "shares_delta": 35000,
+            "amount": 33565000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -2815,26 +2521,44 @@
         "name": "力旺",
         "industry": "半導體業",
         "side": "buy",
-        "buy_count": 2,
-        "sell_count": 0,
-        "same_side_count": 2,
-        "etf_count": 2,
+        "buy_count": 3,
+        "sell_count": 1,
+        "same_side_count": 3,
+        "etf_count": 4,
         "net_signal": 2,
-        "net_shares": 12000,
-        "net_amount": 48420000,
-        "buy_amount": 48420000,
-        "sell_amount": 0,
+        "net_shares": 33000,
+        "net_amount": 133155000,
+        "buy_amount": 141225000,
+        "sell_amount": -8070000,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
+            "etf_code": "00410A",
+            "etf_name": "主動永豐科技趨勢",
+            "issuer": "永豐",
+            "side": "sell",
+            "action": "decreased",
+            "shares_delta": -2000,
+            "amount": -8070000
+          },
+          {
+            "etf_code": "00418A",
+            "etf_name": "主動復華台灣新星",
+            "issuer": "復華",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 4000,
-            "amount": 16140000
+            "shares_delta": 10000,
+            "amount": 40350000
+          },
+          {
+            "etf_code": "00991A",
+            "etf_name": "主動復華未來50",
+            "issuer": "復華",
+            "side": "buy",
+            "action": "increased",
+            "shares_delta": 20000,
+            "amount": 80700000
           },
           {
             "etf_code": "00996A",
@@ -2842,8 +2566,8 @@
             "issuer": "兆豐",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 8000,
-            "amount": 32280000
+            "shares_delta": 5000,
+            "amount": 20175000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -2851,39 +2575,39 @@
         "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
       },
       {
-        "code": "3293",
-        "name": "鈊象",
-        "industry": "文化創意業",
+        "code": "2049",
+        "name": "上銀",
+        "industry": "電機機械",
         "side": "buy",
         "buy_count": 2,
         "sell_count": 0,
         "same_side_count": 2,
         "etf_count": 2,
         "net_signal": 2,
-        "net_shares": 48000,
-        "net_amount": 38784000,
-        "buy_amount": 38784000,
+        "net_shares": 251000,
+        "net_amount": 99521500,
+        "buy_amount": 99521500,
         "sell_amount": 0,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
-            "etf_code": "00991A",
-            "etf_name": "主動復華未來50",
-            "issuer": "復華",
+            "etf_code": "00403A",
+            "etf_name": "主動統一升級50",
+            "issuer": "統一",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 30000,
-            "amount": 24240000
+            "shares_delta": 200000,
+            "amount": 79300000
           },
           {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
+            "etf_code": "00996A",
+            "etf_name": "主動兆豐台灣豐收",
+            "issuer": "兆豐",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 18000,
-            "amount": 14544000
+            "shares_delta": 51000,
+            "amount": 20221500
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -2891,39 +2615,88 @@
         "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
       },
       {
-        "code": "2376",
-        "name": "技嘉",
-        "industry": "電腦及週邊設備業",
+        "code": "2383",
+        "name": "台光電",
+        "industry": "電子零組件業",
+        "side": "buy",
+        "buy_count": 2,
+        "sell_count": 1,
+        "same_side_count": 2,
+        "etf_count": 3,
+        "net_signal": 1,
+        "net_shares": 27000,
+        "net_amount": 90990000,
+        "buy_amount": 340370000,
+        "sell_amount": -249380000,
+        "date": "2026-12-31",
+        "updated_at": "2026-12-31",
+        "details": [
+          {
+            "etf_code": "00400A",
+            "etf_name": "主動國泰動能高息",
+            "issuer": "國泰",
+            "side": "sell",
+            "action": "decreased",
+            "shares_delta": -74000,
+            "amount": -249380000
+          },
+          {
+            "etf_code": "00406A",
+            "etf_name": "主動中信台灣收益",
+            "issuer": "中國信託",
+            "side": "buy",
+            "action": "increased",
+            "shares_delta": 100000,
+            "amount": 337000000
+          },
+          {
+            "etf_code": "00419A",
+            "etf_name": "主動施羅德AI台股",
+            "issuer": "",
+            "side": "buy",
+            "action": "increased",
+            "shares_delta": 1000,
+            "amount": 3370000
+          }
+        ],
+        "source": "ETF資訊網主動 ETF 追蹤",
+        "source_url": "https://www.etfinfo.tw/active",
+        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "industry": "通信網路業",
         "side": "buy",
         "buy_count": 2,
         "sell_count": 0,
         "same_side_count": 2,
         "etf_count": 2,
         "net_signal": 2,
-        "net_shares": 103000,
-        "net_amount": 26265000,
-        "buy_amount": 26265000,
+        "net_shares": 277000,
+        "net_amount": 79776000,
+        "buy_amount": 79776000,
         "sell_amount": 0,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
-            "etf_code": "00985A",
-            "etf_name": "主動野村台灣50",
-            "issuer": "野村",
+            "etf_code": "00416A",
+            "etf_name": "主動台新臺灣中小",
+            "issuer": "台新",
             "side": "buy",
-            "action": "increased",
-            "shares_delta": 89000,
-            "amount": 22695000
+            "action": "added",
+            "shares_delta": 133000,
+            "amount": 38304000
           },
           {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
+            "etf_code": "00996A",
+            "etf_name": "主動兆豐台灣豐收",
+            "issuer": "兆豐",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 14000,
-            "amount": 3570000
+            "shares_delta": 144000,
+            "amount": 41472000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -2931,21 +2704,21 @@
         "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
       },
       {
-        "code": "3406",
-        "name": "玉晶光",
-        "industry": "光電業",
+        "code": "1303",
+        "name": "南亞",
+        "industry": "塑膠工業",
         "side": "mixed",
         "buy_count": 1,
         "sell_count": 1,
         "same_side_count": 1,
         "etf_count": 2,
         "net_signal": 0,
-        "net_shares": 25000,
-        "net_amount": 16925000,
-        "buy_amount": 27080000,
-        "sell_amount": -10155000,
+        "net_shares": -487000,
+        "net_amount": -88390500,
+        "buy_amount": 9075000,
+        "sell_amount": -97465500,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
             "etf_code": "00416A",
@@ -2953,177 +2726,17 @@
             "issuer": "台新",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 40000,
-            "amount": 27080000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -15000,
-            "amount": -10155000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "6223",
-        "name": "旺矽",
-        "industry": "半導體業",
-        "side": "sell",
-        "buy_count": 0,
-        "sell_count": 2,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": -2,
-        "net_shares": -8000,
-        "net_amount": -24320000,
-        "buy_amount": 0,
-        "sell_amount": -24320000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00408A",
-            "etf_name": "主動第一金優股息",
-            "issuer": "第一金",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -3000,
-            "amount": -9120000
-          },
-          {
-            "etf_code": "00994A",
-            "etf_name": "主動第一金台股優",
-            "issuer": "第一金",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -5000,
-            "amount": -15200000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "industry": "電子零組件業",
-        "side": "mixed",
-        "buy_count": 1,
-        "sell_count": 1,
-        "same_side_count": 1,
-        "etf_count": 2,
-        "net_signal": 0,
-        "net_shares": -4000,
-        "net_amount": -24800000,
-        "buy_amount": 12400000,
-        "sell_amount": -37200000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00410A",
-            "etf_name": "主動永豐科技趨勢",
-            "issuer": "永豐",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 2000,
-            "amount": 12400000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -6000,
-            "amount": -37200000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "industry": "半導體業",
-        "side": "mixed",
-        "buy_count": 1,
-        "sell_count": 1,
-        "same_side_count": 1,
-        "etf_count": 2,
-        "net_signal": 0,
-        "net_shares": -66000,
-        "net_amount": -37092000,
-        "buy_amount": 19108000,
-        "sell_amount": -56200000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -100000,
-            "amount": -56200000
+            "shares_delta": 50000,
+            "amount": 9075000
           },
           {
             "etf_code": "00996A",
             "etf_name": "主動兆豐台灣豐收",
             "issuer": "兆豐",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 34000,
-            "amount": 19108000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "5274",
-        "name": "信驊",
-        "industry": "半導體業",
-        "side": "sell",
-        "buy_count": 0,
-        "sell_count": 2,
-        "same_side_count": 2,
-        "etf_count": 2,
-        "net_signal": -2,
-        "net_shares": -6000,
-        "net_amount": -59490000,
-        "buy_amount": 0,
-        "sell_amount": -59490000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00408A",
-            "etf_name": "主動第一金優股息",
-            "issuer": "第一金",
             "side": "sell",
             "action": "removed",
-            "shares_delta": -1000,
-            "amount": -9915000
-          },
-          {
-            "etf_code": "00994A",
-            "etf_name": "主動第一金台股優",
-            "issuer": "第一金",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -5000,
-            "amount": -49575000
+            "shares_delta": -537000,
+            "amount": -97465500
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -3131,88 +2744,8 @@
         "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
       },
       {
-        "code": "6446",
-        "name": "藥華藥",
-        "industry": "生技醫療業",
-        "side": "mixed",
-        "buy_count": 1,
-        "sell_count": 1,
-        "same_side_count": 1,
-        "etf_count": 2,
-        "net_signal": 0,
-        "net_shares": -77000,
-        "net_amount": -111265000,
-        "buy_amount": 10115000,
-        "sell_amount": -121380000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00985A",
-            "etf_name": "主動野村台灣50",
-            "issuer": "野村",
-            "side": "sell",
-            "action": "removed",
-            "shares_delta": -84000,
-            "amount": -121380000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 7000,
-            "amount": 10115000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "3702",
-        "name": "大聯大",
-        "industry": "電子通路業",
-        "side": "mixed",
-        "buy_count": 1,
-        "sell_count": 1,
-        "same_side_count": 1,
-        "etf_count": 2,
-        "net_signal": 0,
-        "net_shares": -1477000,
-        "net_amount": -131600700,
-        "buy_amount": 18621900,
-        "sell_amount": -150222600,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00985A",
-            "etf_name": "主動野村台灣50",
-            "issuer": "野村",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -1686000,
-            "amount": -150222600
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 209000,
-            "amount": 18621900
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "6805",
-        "name": "富世達",
+        "code": "8046",
+        "name": "南電",
         "industry": "電子零組件業",
         "side": "mixed",
         "buy_count": 1,
@@ -3220,30 +2753,30 @@
         "same_side_count": 1,
         "etf_count": 2,
         "net_signal": 0,
-        "net_shares": -145000,
-        "net_amount": -192125000,
-        "buy_amount": 18550000,
-        "sell_amount": -210675000,
+        "net_shares": -399000,
+        "net_amount": -193315500,
+        "buy_amount": 484500,
+        "sell_amount": -193800000,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
-            "etf_code": "00403A",
-            "etf_name": "主動統一升級50",
-            "issuer": "統一",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -159000,
-            "amount": -210675000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
+            "etf_code": "00419A",
+            "etf_name": "主動施羅德AI台股",
+            "issuer": "",
             "side": "buy",
             "action": "increased",
-            "shares_delta": 14000,
-            "amount": 18550000
+            "shares_delta": 1000,
+            "amount": 484500
+          },
+          {
+            "etf_code": "00991A",
+            "etf_name": "主動復華未來50",
+            "issuer": "復華",
+            "side": "sell",
+            "action": "decreased",
+            "shares_delta": -400000,
+            "amount": -193800000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -3251,88 +2784,39 @@
         "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
       },
       {
-        "code": "3017",
-        "name": "奇鋐",
-        "industry": "電腦及週邊設備業",
-        "side": "mixed",
-        "buy_count": 1,
-        "sell_count": 1,
-        "same_side_count": 1,
-        "etf_count": 2,
-        "net_signal": 0,
-        "net_shares": -102000,
-        "net_amount": -243270000,
-        "buy_amount": 31005000,
-        "sell_amount": -274275000,
-        "date": "2026-12-31",
-        "updated_at": "2026-12-30",
-        "details": [
-          {
-            "etf_code": "00400A",
-            "etf_name": "主動國泰動能高息",
-            "issuer": "國泰",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -115000,
-            "amount": -274275000
-          },
-          {
-            "etf_code": "00993A",
-            "etf_name": "主動安聯台灣",
-            "issuer": "安聯",
-            "side": "buy",
-            "action": "increased",
-            "shares_delta": 13000,
-            "amount": 31005000
-          }
-        ],
-        "source": "ETF資訊網主動 ETF 追蹤",
-        "source_url": "https://www.etfinfo.tw/active",
-        "source_note": "以公開成分股快照差異估算，不代表基金實際成交紀錄。"
-      },
-      {
-        "code": "3036",
-        "name": "文曄",
-        "industry": "電子通路業",
+        "code": "2368",
+        "name": "金像電",
+        "industry": "電子零組件業",
         "side": "sell",
         "buy_count": 0,
-        "sell_count": 3,
-        "same_side_count": 3,
-        "etf_count": 3,
-        "net_signal": -3,
-        "net_shares": -2058000,
-        "net_amount": -412629000,
+        "sell_count": 2,
+        "same_side_count": 2,
+        "etf_count": 2,
+        "net_signal": -2,
+        "net_shares": -2848000,
+        "net_amount": -1762912000,
         "buy_amount": 0,
-        "sell_amount": -412629000,
+        "sell_amount": -1762912000,
         "date": "2026-12-31",
-        "updated_at": "2026-12-30",
+        "updated_at": "2026-12-31",
         "details": [
           {
-            "etf_code": "00400A",
-            "etf_name": "主動國泰動能高息",
-            "issuer": "國泰",
+            "etf_code": "00406A",
+            "etf_name": "主動中信台灣收益",
+            "issuer": "中國信託",
             "side": "sell",
             "action": "decreased",
-            "shares_delta": -237000,
-            "amount": -47518500
+            "shares_delta": -2800000,
+            "amount": -1733200000
           },
           {
-            "etf_code": "00985A",
-            "etf_name": "主動野村台灣50",
-            "issuer": "野村",
+            "etf_code": "00418A",
+            "etf_name": "主動復華台灣新星",
+            "issuer": "復華",
             "side": "sell",
             "action": "decreased",
-            "shares_delta": -957000,
-            "amount": -191878500
-          },
-          {
-            "etf_code": "00992A",
-            "etf_name": "主動群益科技創新",
-            "issuer": "群益",
-            "side": "sell",
-            "action": "decreased",
-            "shares_delta": -864000,
-            "amount": -173232000
+            "shares_delta": -48000,
+            "amount": -29712000
           }
         ],
         "source": "ETF資訊網主動 ETF 追蹤",
@@ -3344,7 +2828,7 @@
       "title": "Druckenmiller 風格雷達",
       "subtitle": "先看大盤與產業，再找高信念、可快速驗證 thesis 的股票。",
       "disclaimer": "本工具僅把公開投資哲學轉成量化篩選，僅供研究與教育用途，不構成投資建議。",
-      "generatedAt": "2026-12-31 07:37:27",
+      "generatedAt": "2026-12-31 15:57:20",
       "targetDate": "2026-12-31",
       "status": "ok",
       "market": {
@@ -3353,76 +2837,51 @@
         "suggested_exposure": "0%～20%",
         "score": 0,
         "description": "市場廣度偏弱，保留現金比追高更重要。",
-        "breadth": 2.33
+        "breadth": 2.36
       },
       "industries": [
         {
-          "name": "電子零組件業",
-          "score": 66.4,
-          "netAmount": 1834450500.0,
-          "signals": 7,
-          "sources": [
-            "主動 ETF"
-          ]
-        },
-        {
           "name": "半導體業",
-          "score": 40.3,
-          "netAmount": 281538000.0,
-          "signals": 6,
+          "score": 36.6,
+          "netAmount": 1455578000.0,
+          "signals": 5,
+          "sources": [
+            "主動 ETF",
+            "聖杯過熱",
+            "聖杯出場警示"
+          ]
+        },
+        {
+          "name": "電子零組件業",
+          "score": 29.5,
+          "netAmount": -859529500.0,
+          "signals": 4,
           "sources": [
             "主動 ETF"
           ]
         },
         {
-          "name": "航運業",
-          "score": 19.5,
-          "netAmount": 50135000.0,
+          "name": "電機機械",
+          "score": 18.0,
+          "netAmount": 99521500.0,
           "signals": 1,
-          "sources": [
-            "主動 ETF"
-          ]
-        },
-        {
-          "name": "電腦及週邊設備業",
-          "score": 19.3,
-          "netAmount": -217005000.0,
-          "signals": 2,
           "sources": [
             "主動 ETF"
           ]
         },
         {
           "name": "通信網路業",
-          "score": 18.4,
-          "netAmount": 138750000.0,
+          "score": 17.8,
+          "netAmount": 79776000.0,
           "signals": 1,
           "sources": [
             "主動 ETF"
           ]
         },
         {
-          "name": "金融保險業",
-          "score": 17.7,
-          "netAmount": 69480000.0,
-          "signals": 1,
-          "sources": [
-            "主動 ETF"
-          ]
-        },
-        {
-          "name": "文化創意業",
-          "score": 17.4,
-          "netAmount": 38784000.0,
-          "signals": 1,
-          "sources": [
-            "主動 ETF"
-          ]
-        },
-        {
-          "name": "光電業",
-          "score": 4.7,
-          "netAmount": 16925000.0,
+          "name": "塑膠工業",
+          "score": 3.6,
+          "netAmount": -88390500.0,
           "signals": 1,
           "sources": [
             "主動 ETF"
@@ -3436,7 +2895,7 @@
           "industry": "半導體業",
           "price": 959.0,
           "date": "2026-12-31",
-          "score": 94.0,
+          "score": 100,
           "scoreParts": [
             {
               "source": "動能突破",
@@ -3448,7 +2907,7 @@
             },
             {
               "source": "主動 ETF",
-              "points": 36.0
+              "points": 45.6
             },
             {
               "source": "大盤環境",
@@ -3496,10 +2955,10 @@
           },
           "activeEtf": {
             "side": "buy",
-            "etfCount": 2,
-            "buyCount": 2,
+            "etfCount": 3,
+            "buyCount": 3,
             "sellCount": 0,
-            "netAmount": 99736000
+            "netAmount": 380723000
           },
           "conviction": "高信念",
           "signalCount": 2,
@@ -3569,46 +3028,6 @@
             ]
           },
           "conviction": "觀察核心",
-          "signalCount": 1,
-          "thesisBreak": [
-            "主動 ETF 流向轉為連續賣超",
-            "MACD 柱狀體翻回綠色或突破失敗",
-            "營收 / EPS 成長 thesis 消失"
-          ]
-        },
-        {
-          "code": "3037",
-          "name": "欣興",
-          "industry": "電子零組件業",
-          "price": null,
-          "date": "2026-12-31",
-          "score": 48.0,
-          "scoreParts": [
-            {
-              "source": "主動 ETF",
-              "points": 48.0
-            },
-            {
-              "source": "大盤環境",
-              "points": 0
-            }
-          ],
-          "signals": [
-            "主動 ETF"
-          ],
-          "warnings": [],
-          "thesis": [
-            "主動 ETF 同向加碼"
-          ],
-          "fundamentals": {},
-          "activeEtf": {
-            "side": "buy",
-            "etfCount": 4,
-            "buyCount": 3,
-            "sellCount": 1,
-            "netAmount": 1448370000
-          },
-          "conviction": "小部位試單",
           "signalCount": 1,
           "thesisBreak": [
             "主動 ETF 流向轉為連續賣超",
@@ -3690,16 +3109,16 @@
           ]
         },
         {
-          "code": "6488",
-          "name": "環球晶",
-          "industry": "半導體業",
+          "code": "3037",
+          "name": "欣興",
+          "industry": "電子零組件業",
           "price": null,
           "date": "2026-12-31",
-          "score": 39.1,
+          "score": 44.0,
           "scoreParts": [
             {
               "source": "主動 ETF",
-              "points": 39.1
+              "points": 44.0
             },
             {
               "source": "大盤環境",
@@ -3719,7 +3138,7 @@
             "etfCount": 2,
             "buyCount": 2,
             "sellCount": 0,
-            "netAmount": 254284000
+            "netAmount": 1005708000
           },
           "conviction": "只觀察",
           "signalCount": 1,
@@ -3730,16 +3149,16 @@
           ]
         },
         {
-          "code": "2603",
-          "name": "長榮",
-          "industry": "航運業",
+          "code": "3529",
+          "name": "力旺",
+          "industry": "半導體業",
           "price": null,
           "date": "2026-12-31",
-          "score": 39.0,
+          "score": 40.7,
           "scoreParts": [
             {
               "source": "主動 ETF",
-              "points": 39.0
+              "points": 40.7
             },
             {
               "source": "大盤環境",
@@ -3756,10 +3175,10 @@
           "fundamentals": {},
           "activeEtf": {
             "side": "buy",
-            "etfCount": 3,
+            "etfCount": 4,
             "buyCount": 3,
-            "sellCount": 0,
-            "netAmount": 50135000
+            "sellCount": 1,
+            "netAmount": 133155000
           },
           "conviction": "只觀察",
           "signalCount": 1,
@@ -3833,6 +3252,74 @@
             "MACD 柱狀體翻回綠色或突破失敗",
             "營收 / EPS 成長 thesis 消失"
           ]
+        },
+        {
+          "code": "1474",
+          "name": "弘裕",
+          "industry": null,
+          "price": 9.99,
+          "date": "2026-12-31",
+          "score": 12,
+          "scoreParts": [
+            {
+              "source": "MACD 翻紅",
+              "points": 8
+            },
+            {
+              "source": "CBAS",
+              "points": 8
+            },
+            {
+              "source": "大盤環境",
+              "points": 0
+            }
+          ],
+          "signals": [
+            "MACD 翻紅",
+            "CBAS"
+          ],
+          "warnings": [],
+          "thesis": [
+            "MACD翻紅第3天",
+            "EPS 衰退",
+            "估值偏高",
+            "可轉債雙低提供非線性觀察點"
+          ],
+          "fundamentals": {
+            "pe": 76.84615,
+            "growth": -0.926,
+            "rev_yoy": -0.0,
+            "rev_qoq": null,
+            "quarters": [
+              {
+                "date": "2026-09",
+                "revenue": 727601000.0,
+                "qoq": 0.071055199895191
+              },
+              {
+                "date": "2026-06",
+                "revenue": 679331000.0,
+                "qoq": -0.016929800442817243
+              },
+              {
+                "date": "2026-03",
+                "revenue": 691030000.0,
+                "qoq": -0.07561440213174665
+              },
+              {
+                "date": "2025-12",
+                "revenue": 747556000.0,
+                "qoq": 0.026933168486846622
+              }
+            ]
+          },
+          "conviction": "只觀察",
+          "signalCount": 2,
+          "thesisBreak": [
+            "主動 ETF 流向轉為連續賣超",
+            "MACD 柱狀體翻回綠色或突破失敗",
+            "營收 / EPS 成長 thesis 消失"
+          ]
         }
       ],
       "principles": [
@@ -3850,7 +3337,7 @@
       "title": "台股聖杯雷達",
       "subtitle": "大盤決定倉位，產業決定方向，個股決定進場，風控決定能不能活下來。",
       "disclaimer": "本工具僅供研究與教育用途，不構成投資建議。",
-      "generatedAt": "2026-12-31 07:37:27",
+      "generatedAt": "2026-12-31 15:57:20",
       "targetDate": "2026-12-31",
       "dataSource": "twstock universe + yfinance history",
       "market": {
@@ -3869,28 +3356,409 @@
       },
       "industries": [
         {
-          "industry": "綠能環保",
+          "industry": "半導體業",
           "baseIndustries": [
-            "綠能環保"
+            "半導體業"
           ],
-          "return5": 0.009900933071139003,
-          "return20": 0.08510640672344479,
-          "return60": -0.12258066156859039,
-          "volumeRatio": 0.7292383094160002,
-          "relativeStrength20": 0.08510640672344479,
-          "stockCount": 1,
-          "industryScore": 100.0,
+          "return5": 0.18284711828027328,
+          "return20": 0.6943820837212654,
+          "return60": -0.036363625274271824,
+          "volumeRatio": 1.6298897834292065,
+          "relativeStrength20": 0.6943820837212654,
+          "stockCount": 2,
+          "industryScore": 80.0,
           "status": "主流強勢",
           "rank": 1
+        },
+        {
+          "industry": "航運-貨櫃",
+          "baseIndustries": [
+            "航運業"
+          ],
+          "return5": 0.04878048780487805,
+          "return20": 0.023809523809523808,
+          "return60": -0.027149321266968326,
+          "volumeRatio": 0.389182401840231,
+          "relativeStrength20": 0.023809523809523808,
+          "stockCount": 1,
+          "industryScore": 20.0,
+          "status": "弱勢避開",
+          "rank": 2
         }
       ],
-      "usIndustries": [],
-      "usTaiwanMatches": [],
+      "usIndustries": [
+        {
+          "symbol": "IGV",
+          "name": "美股軟體",
+          "mappedIndustries": [
+            "資訊服務-資安雲端"
+          ],
+          "return5": 0.00791754066862015,
+          "return20": 0.03984162471449613,
+          "return60": -0.060812367141058137,
+          "volumeRatio": 0.4442486551535127,
+          "relativeStrength20": 0.06119880817897941,
+          "industryScore": 78.0,
+          "status": "轉強觀察",
+          "rank": 1
+        },
+        {
+          "symbol": "XLV",
+          "name": "美股醫療",
+          "mappedIndustries": [
+            "生技醫療-製藥",
+            "生技醫療-醫材通路"
+          ],
+          "return5": -0.00022248157184546214,
+          "return20": -0.02241076587934169,
+          "return60": 0.07558803734289402,
+          "volumeRatio": 0.48431829730427756,
+          "relativeStrength20": -0.0010535824148584089,
+          "industryScore": 71.0,
+          "status": "轉強觀察",
+          "rank": 2
+        },
+        {
+          "symbol": "XLE",
+          "name": "美股能源",
+          "mappedIndustries": [
+            "油電燃氣業",
+            "化學工業",
+            "塑膠工業"
+          ],
+          "return5": 0.02218066043975512,
+          "return20": -0.011549349739169172,
+          "return60": -0.013254921109068627,
+          "volumeRatio": 0.5809282317404649,
+          "relativeStrength20": 0.009807833725314108,
+          "industryScore": 71.0,
+          "status": "轉強觀察",
+          "rank": 3
+        },
+        {
+          "symbol": "XLC",
+          "name": "美股通訊服務",
+          "mappedIndustries": [
+            "通信網路-網通設備",
+            "通信網路-射頻天線"
+          ],
+          "return5": -0.02726805205180792,
+          "return20": 0.025956432617376377,
+          "return60": 0.01603225159931992,
+          "volumeRatio": 0.6665684979760153,
+          "relativeStrength20": 0.04731361608185966,
+          "industryScore": 68.5,
+          "status": "轉強觀察",
+          "rank": 4
+        },
+        {
+          "symbol": "XLK",
+          "name": "美股科技",
+          "mappedIndustries": [
+            "半導體-IC設計",
+            "半導體-晶圓代工",
+            "電腦週邊-伺服器AI",
+            "資訊服務-資安雲端",
+            "電子零組件-PCB"
+          ],
+          "return5": -0.0216863061490698,
+          "return20": -0.005348341575143697,
+          "return60": -0.19211631246132427,
+          "volumeRatio": 0.5151101783796261,
+          "relativeStrength20": 0.016008841889339584,
+          "industryScore": 52.5,
+          "status": "中性",
+          "rank": 5
+        },
+        {
+          "symbol": "XLF",
+          "name": "美股金融",
+          "mappedIndustries": [
+            "金融-金控銀行",
+            "金融-證券期貨",
+            "金融-保險"
+          ],
+          "return5": -0.009726241193714407,
+          "return20": -0.03897919206297578,
+          "return60": 0.017959660263799637,
+          "volumeRatio": 0.38890863220047406,
+          "relativeStrength20": -0.0176220085984925,
+          "industryScore": 46.0,
+          "status": "弱勢避開",
+          "rank": 6
+        },
+        {
+          "symbol": "XLI",
+          "name": "美股工業",
+          "mappedIndustries": [
+            "電機機械-工具機",
+            "電機機械-自動化設備",
+            "航運-散裝航空"
+          ],
+          "return5": -0.016253863803659212,
+          "return20": -0.029552383864259645,
+          "return60": -0.03351153039925504,
+          "volumeRatio": 0.4469266454953439,
+          "relativeStrength20": -0.008195200399776364,
+          "industryScore": 43.0,
+          "status": "弱勢避開",
+          "rank": 7
+        },
+        {
+          "symbol": "XLY",
+          "name": "美股非必需消費",
+          "mappedIndustries": [
+            "汽車工業",
+            "貿易百貨業",
+            "觀光餐旅"
+          ],
+          "return5": -0.017484582359117838,
+          "return20": -0.041529341547296025,
+          "return60": 0.041174350374681666,
+          "volumeRatio": 0.5252851979029454,
+          "relativeStrength20": -0.020172158082812745,
+          "industryScore": 41.5,
+          "status": "弱勢避開",
+          "rank": 8
+        },
+        {
+          "symbol": "XLP",
+          "name": "美股民生消費",
+          "mappedIndustries": [
+            "食品工業",
+            "貿易百貨業"
+          ],
+          "return5": -0.007921291794503123,
+          "return20": -0.0436347777887822,
+          "return60": 0.07176032882875741,
+          "volumeRatio": 0.44164996893441105,
+          "relativeStrength20": -0.02227759432429892,
+          "industryScore": 41.5,
+          "status": "弱勢避開",
+          "rank": 9
+        },
+        {
+          "symbol": "XLB",
+          "name": "美股原物料",
+          "mappedIndustries": [
+            "鋼鐵-上游原料",
+            "鋼鐵-不鏽鋼扣件",
+            "水泥工業",
+            "玻璃陶瓷"
+          ],
+          "return5": -0.0032447747506811875,
+          "return20": -0.04674165599732764,
+          "return60": -0.01166294031160853,
+          "volumeRatio": 0.5362335469378755,
+          "relativeStrength20": -0.025384472532844357,
+          "industryScore": 33.0,
+          "status": "弱勢避開",
+          "rank": 10
+        }
+      ],
+      "usTaiwanMatches": [
+        {
+          "symbol": "IGV",
+          "name": "美股軟體",
+          "rank": 1,
+          "industryScore": 78.0,
+          "status": "轉強觀察",
+          "return5": 0.79,
+          "return20": 3.98,
+          "return60": -6.08,
+          "relativeStrength20": 6.12,
+          "volumeRatio": 0.44,
+          "mappedIndustries": [
+            "資訊服務-資安雲端"
+          ],
+          "stocks": []
+        },
+        {
+          "symbol": "XLV",
+          "name": "美股醫療",
+          "rank": 2,
+          "industryScore": 71.0,
+          "status": "轉強觀察",
+          "return5": -0.02,
+          "return20": -2.24,
+          "return60": 7.56,
+          "relativeStrength20": -0.11,
+          "volumeRatio": 0.48,
+          "mappedIndustries": [
+            "生技醫療-製藥",
+            "生技醫療-醫材通路"
+          ],
+          "stocks": []
+        },
+        {
+          "symbol": "XLE",
+          "name": "美股能源",
+          "rank": 3,
+          "industryScore": 71.0,
+          "status": "轉強觀察",
+          "return5": 2.22,
+          "return20": -1.15,
+          "return60": -1.33,
+          "relativeStrength20": 0.98,
+          "volumeRatio": 0.58,
+          "mappedIndustries": [
+            "化學工業",
+            "塑膠工業",
+            "油電燃氣業"
+          ],
+          "stocks": []
+        },
+        {
+          "symbol": "XLC",
+          "name": "美股通訊服務",
+          "rank": 4,
+          "industryScore": 68.5,
+          "status": "轉強觀察",
+          "return5": -2.73,
+          "return20": 2.6,
+          "return60": 1.6,
+          "relativeStrength20": 4.73,
+          "volumeRatio": 0.67,
+          "mappedIndustries": [
+            "通信網路-射頻天線",
+            "通信網路-網通設備"
+          ],
+          "stocks": []
+        },
+        {
+          "symbol": "XLK",
+          "name": "美股科技",
+          "rank": 5,
+          "industryScore": 52.5,
+          "status": "中性",
+          "return5": -2.17,
+          "return20": -0.53,
+          "return60": -19.21,
+          "relativeStrength20": 1.6,
+          "volumeRatio": 0.52,
+          "mappedIndustries": [
+            "半導體-IC設計",
+            "半導體-晶圓代工",
+            "資訊服務-資安雲端",
+            "電子零組件-PCB",
+            "電腦週邊-伺服器AI"
+          ],
+          "stocks": []
+        },
+        {
+          "symbol": "XLF",
+          "name": "美股金融",
+          "rank": 6,
+          "industryScore": 46.0,
+          "status": "弱勢避開",
+          "return5": -0.97,
+          "return20": -3.9,
+          "return60": 1.8,
+          "relativeStrength20": -1.76,
+          "volumeRatio": 0.39,
+          "mappedIndustries": [
+            "金融-保險",
+            "金融-證券期貨",
+            "金融-金控銀行"
+          ],
+          "stocks": []
+        }
+      ],
       "candidates": {
         "breakout": [],
         "pullback": [],
-        "overheated": [],
-        "exit": []
+        "overheated": [
+          {
+            "code": "3259.TWO",
+            "name": "鑫創",
+            "industry": "半導體業",
+            "baseIndustry": "半導體業",
+            "close": 15.6,
+            "price": 15.6,
+            "date": "2026-12-31",
+            "return5": 41.18,
+            "return20": 140.0,
+            "return60": 20.0,
+            "relativeStrength20": 140.0,
+            "volumeRatio": 2.59,
+            "signal": "過熱觀察",
+            "bucket": "overheated",
+            "score": 56.0,
+            "action": "過熱勿追",
+            "ma5": 13.73,
+            "ma10": 11.49,
+            "ma20": 9.02,
+            "ma60": 9.16,
+            "ma120": 11.15,
+            "stopPrices": {
+              "MA20": 9.02,
+              "最近回檔低點": 6.0,
+              "固定 7%": 14.51
+            },
+            "positionSizing": {
+              "valid": true,
+              "riskAmount": 10000.0,
+              "positionValue": 23696.0,
+              "rawPositionValue": 23696.0,
+              "shares": 1518,
+              "lots": 1,
+              "oddLot": 518,
+              "stopPrice": 9.02,
+              "maxLoss": 9994.0,
+              "riskRewardTo8Pct": 0.19,
+              "firstTakeProfit": 16.85,
+              "secondTakeProfit": 17.94,
+              "exceedsSingleLimit": false,
+              "exceedsIndustryLimit": false
+            }
+          }
+        ],
+        "exit": [
+          {
+            "code": "3122.TWO",
+            "name": "笙泉",
+            "industry": "半導體業",
+            "baseIndustry": "半導體業",
+            "close": 17.6,
+            "price": 17.6,
+            "date": "2026-12-30",
+            "return5": -4.61,
+            "return20": -1.12,
+            "return60": -27.27,
+            "relativeStrength20": -1.12,
+            "volumeRatio": 0.67,
+            "signal": "減碼警示",
+            "bucket": "exit",
+            "score": 42.7,
+            "action": "減碼",
+            "ma5": 17.85,
+            "ma10": 17.69,
+            "ma20": 17.51,
+            "ma60": 19.95,
+            "ma120": 22.67,
+            "stopPrices": {
+              "MA20": 17.51,
+              "最近回檔低點": 16.5,
+              "固定 7%": 16.37
+            },
+            "positionSizing": {
+              "valid": true,
+              "riskAmount": 10000.0,
+              "positionValue": 200000.0,
+              "rawPositionValue": 2011422.0,
+              "shares": 11363,
+              "lots": 11,
+              "oddLot": 363,
+              "stopPrice": 17.51,
+              "maxLoss": 994.0,
+              "riskRewardTo8Pct": 16.09,
+              "firstTakeProfit": 19.01,
+              "secondTakeProfit": 20.24,
+              "exceedsSingleLimit": true,
+              "exceedsIndustryLimit": false
+            }
+          }
+        ]
       },
       "rerun": {
         "githubActions": "Actions > Daily Stock Scan > Run workflow，可選只重跑台股聖杯與美股產業資料。",
@@ -3914,29 +3782,14 @@
       "status": "needs_sponsor",
       "source": "FinMind TaiwanStockTradingDailyReport",
       "sourceNote": "目前的 FINMIND_TOKEN 可登入，但 TaiwanStockTradingDailyReport 需要 FinMind Sponsor 權限。",
-      "generatedAt": "2026-12-31 07:37:30",
+      "generatedAt": "2026-12-31 15:57:23",
       "date": "2026-12-31",
       "targets": 36,
       "items": [],
       "errors": [
         {
-          "code": "2891",
-          "name": "中信金",
-          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-        },
-        {
-          "code": "4541",
-          "name": "晟田",
-          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-        },
-        {
-          "code": "6488",
-          "name": "環球晶",
-          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-        },
-        {
-          "code": "1452",
-          "name": "宏益",
+          "code": "1623",
+          "name": "大東電",
           "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
         },
         {
@@ -3945,18 +3798,8 @@
           "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
         },
         {
-          "code": "2345",
-          "name": "智邦",
-          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-        },
-        {
-          "code": "2379",
-          "name": "瑞昱",
-          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
-        },
-        {
-          "code": "2308",
-          "name": "台達電",
+          "code": "2383",
+          "name": "台光電",
           "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
         },
         {
@@ -3965,8 +3808,33 @@
           "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
         },
         {
-          "code": "3293",
-          "name": "鈊象",
+          "code": "6285",
+          "name": "啟碁",
+          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+        },
+        {
+          "code": "1452",
+          "name": "宏益",
+          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+        },
+        {
+          "code": "2049",
+          "name": "上銀",
+          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+        },
+        {
+          "code": "2379",
+          "name": "瑞昱",
+          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+        },
+        {
+          "code": "2331",
+          "name": "精英",
+          "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
+        },
+        {
+          "code": "1720",
+          "name": "生達",
           "message": "Your level is free. Please update your user level. Detail information:https://finmindtrade.com/analysis/#/Sponsor/sponsor"
         }
       ]
@@ -4015,6 +3883,27 @@
         "desc": "CB:晟田六 | 雙低:115.49"
       },
       {
+        "code": "1474.TW",
+        "name": "弘裕",
+        "price": 9.99,
+        "pct_change": 0.0,
+        "cb_code": "14743",
+        "cb_name": "弘裕三",
+        "cb_price": 94.0,
+        "conversion_price": 14.5,
+        "conversion_value": 68.9,
+        "premium_pct": 36.44,
+        "double_low": 130.44,
+        "cb_trade_date": "2026-12-28",
+        "cb_units": 1.0,
+        "cb_trade_value": 94000.0,
+        "maturity_date": "2028-03-31",
+        "put_option_date": null,
+        "put_option_price": 0.0,
+        "guaranteed": false,
+        "desc": "CB:弘裕三 | 雙低:130.44"
+      },
+      {
         "code": "8222.TW",
         "name": "寶一",
         "price": 34.4,
@@ -4057,25 +3946,25 @@
         "desc": "CB:碩禾三 | 雙低:146.07"
       },
       {
-        "code": "4541.TWO",
-        "name": "晟田",
-        "price": 59.9,
-        "pct_change": 9.91,
-        "cb_code": "45415",
-        "cb_name": "晟田五",
-        "cb_price": 115.0,
-        "conversion_price": 68.8,
-        "conversion_value": 87.06,
-        "premium_pct": 32.09,
-        "double_low": 147.09,
+        "code": "1609.TW",
+        "name": "大亞",
+        "price": 29.5,
+        "pct_change": 5.17,
+        "cb_code": "16095",
+        "cb_name": "大亞五",
+        "cb_price": 98.0,
+        "conversion_price": 53.1,
+        "conversion_value": 55.56,
+        "premium_pct": 76.4,
+        "double_low": 174.4,
         "cb_trade_date": "2026-12-31",
-        "cb_units": 58.0,
-        "cb_trade_value": 6562050.0,
-        "maturity_date": "2031-09-21",
-        "put_option_date": "2029-09-21",
-        "put_option_price": 100.0,
-        "guaranteed": true,
-        "desc": "CB:晟田五 | 雙低:147.09"
+        "cb_units": 1.0,
+        "cb_trade_value": 98000.0,
+        "maturity_date": "2029-09-30",
+        "put_option_date": "2027-09-30",
+        "put_option_price": 100.75,
+        "guaranteed": false,
+        "desc": "CB:大亞五 | 雙低:174.4"
       }
     ]
   }
